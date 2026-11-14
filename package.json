@@ -1,0 +1,14 @@
+{
+  "name": "poke-oracle",
+  "version": "1.4.0",
+  "private": true,
+  "description": "360 real Korean/English Pokemon card pairs with daily fortunes, Reset, and Pokemon backgrounds",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs"
+  }
+}
