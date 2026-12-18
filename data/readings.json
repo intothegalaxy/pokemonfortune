@@ -8278,5 +8278,3570 @@
       "money": "Set a small limit for spending purely for fun.",
       "advice": "Enjoy a favorite short video or a funny story."
     }
+  },
+  {
+    "id": "30th-001",
+    "ko": {
+      "name": "아라리",
+      "energy": "꾸준한 성장의 에너지",
+      "title": "눈에 보이지 않아도, 잘 자라고 있어요.",
+      "message": "결과가 늦다고 지금까지의 노력이 사라지는 건 아니에요. 오늘은 새로운 일을 늘리기보다 이미 시작한 것에 물을 주듯 돌봐보세요. 작은 꾸준함도 충분히 의미 있어요.",
+      "love": "거창한 표현보다 약속을 지키는 작은 행동이 잘 어울려요.",
+      "work": "하던 일을 끝까지 다듬어보세요. 기본을 챙기는 날이에요.",
+      "money": "꾸준히 나가는 비용을 점검하고 불필요한 구독을 살펴봐요.",
+      "advice": "지켜오던 좋은 습관 하나를 오늘도 이어가세요."
+    },
+    "en": {
+      "name": "Exeggcute",
+      "energy": "The energy of steady growth",
+      "title": "Even unseen progress is still progress.",
+      "message": "Slow results don’t erase the effort you’ve made. Rather than starting more things, tend to something already growing. Small, steady care is meaningful too.",
+      "love": "A promise kept can mean more than a grand gesture.",
+      "work": "Give an existing task a thoughtful finishing touch. Take care of the basics.",
+      "money": "Review recurring costs and subscriptions you no longer need.",
+      "advice": "Keep one small, helpful habit going today."
+    }
+  },
+  {
+    "id": "30th-002",
+    "ko": {
+      "name": "알로라 나시",
+      "energy": "새로운 시작의 에너지",
+      "title": "아주 작은 시작에도 가능성이 담겨 있어요.",
+      "message": "처음부터 능숙하지 않아도 괜찮아요. 오늘은 배우고 싶은 것이나 해보고 싶은 일에 작은 씨앗을 심어보세요. 다른 사람과 비교하기보다 어제의 나보다 한 발만 나아가 보세요.",
+      "love": "꾸밈없는 관심을 보여주세요. 자연스러움이 잘 어울려요.",
+      "work": "모르는 것을 질문하고, 배운 내용을 짧게 기록해요.",
+      "money": "새로운 계획에는 작고 현실적인 예산부터 세워보세요.",
+      "advice": "배우고 싶은 것의 첫 문장이나 첫 페이지를 읽어보세요."
+    },
+    "en": {
+      "name": "Alolan Exeggutor",
+      "energy": "The energy of beginnings",
+      "title": "Even the smallest beginning holds possibility.",
+      "message": "You don’t have to be good at something right away. Plant a little seed for a skill or idea you’d like to explore. Move one step beyond yesterday without comparing yourself.",
+      "love": "Show simple, genuine interest. There’s no need to put on a performance.",
+      "work": "Ask about what you don’t know and make a short note of what you learn.",
+      "money": "Give a new plan a small, realistic starting budget.",
+      "advice": "Read the first page of something you’d like to learn."
+    }
+  },
+  {
+    "id": "30th-003",
+    "ko": {
+      "name": "볼비트",
+      "energy": "푸른 여유의 에너지",
+      "title": "천천히 자라는 것들이 가장 오래 남아요.",
+      "message": "조급해하지 않아도 당신의 시간은 분명히 쌓이고 있어요. 오늘은 잠시 속도를 늦추고 지금 곁에 있는 소소한 기쁨을 느껴보세요.",
+      "love": "함께 산책하거나 조용히 밥을 먹는 평범한 시간이 마음을 채워줘요.",
+      "work": "한 번에 끝내려 애쓰기보다 꾸준히 이어갈 수 있는 리듬을 만들어봐요.",
+      "money": "작은 절약이 모여 큰 안심이 되는 날이에요. 소소한 소비를 점검해요.",
+      "advice": "잠깐 창밖의 하늘이나 초록빛 풍경을 바라보며 눈을 쉬게 해주세요."
+    },
+    "en": {
+      "name": "Volbeat",
+      "energy": "The energy of unhurried growth",
+      "title": "What grows gently tends to last the longest.",
+      "message": "Even when progress feels quiet, your efforts are steadily taking root. Slow down for a moment today and notice the small comforts nearby.",
+      "love": "A simple shared walk or quiet meal nourishes a bond deeply.",
+      "work": "Build a rhythm you can sustain rather than rushing to finish everything at once.",
+      "money": "Small mindful savings add up to real calm over time.",
+      "advice": "Take a short break to look at the sky or something green."
+    }
+  },
+  {
+    "id": "30th-004",
+    "ko": {
+      "name": "네오비트",
+      "energy": "푸른 여유의 에너지",
+      "title": "천천히 자라는 것들이 가장 오래 남아요.",
+      "message": "조급해하지 않아도 당신의 시간은 분명히 쌓이고 있어요. 오늘은 잠시 속도를 늦추고 지금 곁에 있는 소소한 기쁨을 느껴보세요.",
+      "love": "함께 산책하거나 조용히 밥을 먹는 평범한 시간이 마음을 채워줘요.",
+      "work": "한 번에 끝내려 애쓰기보다 꾸준히 이어갈 수 있는 리듬을 만들어봐요.",
+      "money": "작은 절약이 모여 큰 안심이 되는 날이에요. 소소한 소비를 점검해요.",
+      "advice": "잠깐 창밖의 하늘이나 초록빛 풍경을 바라보며 눈을 쉬게 해주세요."
+    },
+    "en": {
+      "name": "Illumise",
+      "energy": "The energy of unhurried growth",
+      "title": "What grows gently tends to last the longest.",
+      "message": "Even when progress feels quiet, your efforts are steadily taking root. Slow down for a moment today and notice the small comforts nearby.",
+      "love": "A simple shared walk or quiet meal nourishes a bond deeply.",
+      "work": "Build a rhythm you can sustain rather than rushing to finish everything at once.",
+      "money": "Small mindful savings add up to real calm over time.",
+      "advice": "Take a short break to look at the sky or something green."
+    }
+  },
+  {
+    "id": "30th-005",
+    "ko": {
+      "name": "트로피우스",
+      "energy": "새로운 시작의 에너지",
+      "title": "아주 작은 시작에도 가능성이 담겨 있어요.",
+      "message": "처음부터 능숙하지 않아도 괜찮아요. 오늘은 배우고 싶은 것이나 해보고 싶은 일에 작은 씨앗을 심어보세요. 다른 사람과 비교하기보다 어제의 나보다 한 발만 나아가 보세요.",
+      "love": "꾸밈없는 관심을 보여주세요. 자연스러움이 잘 어울려요.",
+      "work": "모르는 것을 질문하고, 배운 내용을 짧게 기록해요.",
+      "money": "새로운 계획에는 작고 현실적인 예산부터 세워보세요.",
+      "advice": "배우고 싶은 것의 첫 문장이나 첫 페이지를 읽어보세요."
+    },
+    "en": {
+      "name": "Tropius",
+      "energy": "The energy of beginnings",
+      "title": "Even the smallest beginning holds possibility.",
+      "message": "You don’t have to be good at something right away. Plant a little seed for a skill or idea you’d like to explore. Move one step beyond yesterday without comparing yourself.",
+      "love": "Show simple, genuine interest. There’s no need to put on a performance.",
+      "work": "Ask about what you don’t know and make a short note of what you learn.",
+      "money": "Give a new plan a small, realistic starting budget.",
+      "advice": "Read the first page of something you’d like to learn."
+    }
+  },
+  {
+    "id": "30th-006",
+    "ko": {
+      "name": "체리버",
+      "energy": "푸른 여유의 에너지",
+      "title": "천천히 자라는 것들이 가장 오래 남아요.",
+      "message": "조급해하지 않아도 당신의 시간은 분명히 쌓이고 있어요. 오늘은 잠시 속도를 늦추고 지금 곁에 있는 소소한 기쁨을 느껴보세요.",
+      "love": "함께 산책하거나 조용히 밥을 먹는 평범한 시간이 마음을 채워줘요.",
+      "work": "한 번에 끝내려 애쓰기보다 꾸준히 이어갈 수 있는 리듬을 만들어봐요.",
+      "money": "작은 절약이 모여 큰 안심이 되는 날이에요. 소소한 소비를 점검해요.",
+      "advice": "잠깐 창밖의 하늘이나 초록빛 풍경을 바라보며 눈을 쉬게 해주세요."
+    },
+    "en": {
+      "name": "Cherubi",
+      "energy": "The energy of unhurried growth",
+      "title": "What grows gently tends to last the longest.",
+      "message": "Even when progress feels quiet, your efforts are steadily taking root. Slow down for a moment today and notice the small comforts nearby.",
+      "love": "A simple shared walk or quiet meal nourishes a bond deeply.",
+      "work": "Build a rhythm you can sustain rather than rushing to finish everything at once.",
+      "money": "Small mindful savings add up to real calm over time.",
+      "advice": "Take a short break to look at the sky or something green."
+    }
+  },
+  {
+    "id": "30th-007",
+    "ko": {
+      "name": "체리꼬",
+      "energy": "푸른 여유의 에너지",
+      "title": "천천히 자라는 것들이 가장 오래 남아요.",
+      "message": "조급해하지 않아도 당신의 시간은 분명히 쌓이고 있어요. 오늘은 잠시 속도를 늦추고 지금 곁에 있는 소소한 기쁨을 느껴보세요.",
+      "love": "함께 산책하거나 조용히 밥을 먹는 평범한 시간이 마음을 채워줘요.",
+      "work": "한 번에 끝내려 애쓰기보다 꾸준히 이어갈 수 있는 리듬을 만들어봐요.",
+      "money": "작은 절약이 모여 큰 안심이 되는 날이에요. 소소한 소비를 점검해요.",
+      "advice": "잠깐 창밖의 하늘이나 초록빛 풍경을 바라보며 눈을 쉬게 해주세요."
+    },
+    "en": {
+      "name": "Cherrim",
+      "energy": "The energy of unhurried growth",
+      "title": "What grows gently tends to last the longest.",
+      "message": "Even when progress feels quiet, your efforts are steadily taking root. Slow down for a moment today and notice the small comforts nearby.",
+      "love": "A simple shared walk or quiet meal nourishes a bond deeply.",
+      "work": "Build a rhythm you can sustain rather than rushing to finish everything at once.",
+      "money": "Small mindful savings add up to real calm over time.",
+      "advice": "Take a short break to look at the sky or something green."
+    }
+  },
+  {
+    "id": "30th-008",
+    "ko": {
+      "name": "비비용",
+      "energy": "푸른 여유의 에너지",
+      "title": "천천히 자라는 것들이 가장 오래 남아요.",
+      "message": "조급해하지 않아도 당신의 시간은 분명히 쌓이고 있어요. 오늘은 잠시 속도를 늦추고 지금 곁에 있는 소소한 기쁨을 느껴보세요.",
+      "love": "함께 산책하거나 조용히 밥을 먹는 평범한 시간이 마음을 채워줘요.",
+      "work": "한 번에 끝내려 애쓰기보다 꾸준히 이어갈 수 있는 리듬을 만들어봐요.",
+      "money": "작은 절약이 모여 큰 안심이 되는 날이에요. 소소한 소비를 점검해요.",
+      "advice": "잠깐 창밖의 하늘이나 초록빛 풍경을 바라보며 눈을 쉬게 해주세요."
+    },
+    "en": {
+      "name": "Vivillon",
+      "energy": "The energy of unhurried growth",
+      "title": "What grows gently tends to last the longest.",
+      "message": "Even when progress feels quiet, your efforts are steadily taking root. Slow down for a moment today and notice the small comforts nearby.",
+      "love": "A simple shared walk or quiet meal nourishes a bond deeply.",
+      "work": "Build a rhythm you can sustain rather than rushing to finish everything at once.",
+      "money": "Small mindful savings add up to real calm over time.",
+      "advice": "Take a short break to look at the sky or something green."
+    }
+  },
+  {
+    "id": "30th-009",
+    "ko": {
+      "name": "식스테일",
+      "energy": "꾸준한 열정의 에너지",
+      "title": "작은 불꽃을 오래 지키는 날이에요.",
+      "message": "크게 불태우기보다 마음이 좋아하는 일에 조금씩 힘을 보태보세요. 꾸준히 이어갈 수 있는 속도가 중요해요. 좋아하는 마음을 부담으로 바꾸지 않아도 괜찮아요.",
+      "love": "솔직하고 따뜻한 말 한마디를 건네보세요.",
+      "work": "짧게 집중할 시간을 정하고, 끝나면 충분히 쉬어요.",
+      "money": "의욕만으로 장바구니를 채우기보다, 각 물건을 언제 쓸지 생각해보세요.",
+      "advice": "좋아하는 일에 딱 15분을 내어주세요."
+    },
+    "en": {
+      "name": "Vulpix",
+      "energy": "The energy of a steady spark",
+      "title": "Keep the little flame burning gently.",
+      "message": "Instead of burning all your energy at once, give a little to something you enjoy. A sustainable pace matters. You don’t need to turn a passion into pressure.",
+      "love": "Offer one honest, warm sentence.",
+      "work": "Set a short focus session, then give yourself a real break.",
+      "money": "Before filling a cart with enthusiasm, picture when you’ll use each item.",
+      "advice": "Give something you enjoy exactly fifteen minutes today."
+    }
+  },
+  {
+    "id": "30th-010",
+    "ko": {
+      "name": "나인테일",
+      "energy": "작은 용기의 에너지",
+      "title": "완벽한 순간보다, 첫걸음이 먼저예요.",
+      "message": "마음속에 미뤄둔 일이 있다면 오늘은 작게 시작해보세요. 나인테일의 불꽃처럼 열정은 행동할 때 살아나요. 속도보다 방향을 확인하며 움직여도 충분해요.",
+      "love": "마음을 솔직히 표현하되 상대의 속도도 존중해주세요.",
+      "work": "가장 중요한 일 하나를 정하고, 첫 10분만 집중해보세요.",
+      "money": "의욕에 앞선 큰 소비는 잠시 미뤄보세요. 필요한 것부터 챙겨요.",
+      "advice": "미뤄둔 일의 첫 단계만 끝내보세요."
+    },
+    "en": {
+      "name": "Ninetales",
+      "energy": "The energy of courage",
+      "title": "The first step matters more than perfect timing.",
+      "message": "Start small with something you’ve been putting off. Like Ninetales’s flame, enthusiasm comes alive through action. You can move gently and still move forward.",
+      "love": "Be honest about your feelings while respecting the other person’s pace.",
+      "work": "Choose one important task and give it your first ten focused minutes.",
+      "money": "Let big impulse purchases wait. Take care of the essentials first.",
+      "advice": "Complete just the first step of a task you’ve been avoiding."
+    }
+  },
+  {
+    "id": "30th-011",
+    "ko": {
+      "name": "파이어",
+      "energy": "고요한 직감의 에너지",
+      "title": "조용히 들여다보면, 답이 더 선명해져요.",
+      "message": "오늘은 빠른 대답보다 잠깐의 여유가 잘 어울려요. 주변의 소리를 조금 줄이고 내 마음이 편안해지는 선택을 살펴보세요. 서두르지 않아도 괜찮아요.",
+      "love": "말뿐 아니라 상대가 보여주는 작은 배려에도 주목해보세요.",
+      "work": "결론을 내리기 전에 놓친 정보가 없는지 차분히 확인해요.",
+      "money": "급한 제안일수록 조건을 읽어보세요. 모르는 부분은 질문해요.",
+      "advice": "알림을 끄고 10분간 조용히 생각을 정리해보세요."
+    },
+    "en": {
+      "name": "Moltres",
+      "energy": "The energy of quiet intuition",
+      "title": "A quiet moment can make the answer clearer.",
+      "message": "A pause may serve you better than a quick reply today. Turn down the noise and notice which choice feels calm and grounded. There’s no need to rush.",
+      "love": "Notice the little acts of care, not just the words.",
+      "work": "Check for missing information before drawing a conclusion.",
+      "money": "Read the terms of urgent offers. Ask about anything you don’t understand.",
+      "advice": "Turn off notifications and spend ten quiet minutes sorting your thoughts."
+    }
+  },
+  {
+    "id": "30th-012",
+    "ko": {
+      "name": "칠색조",
+      "energy": "축제의 불꽃 에너지",
+      "title": "설레는 마음을 숨기지 않아도 괜찮아요.",
+      "message": "오늘의 작은 호기심과 열정은 생각보다 멀리까지 빛을 전해요. 망설이던 일에 가볍게 불씨를 붙여보면 기분 좋은 흐름이 열릴 거예요.",
+      "love": "반가운 마음은 아끼지 말고 따뜻하게 표현해보세요.",
+      "work": "가장 기대되는 일부터 시작하면 나머지 일에도 자연스레 속도가 붙어요.",
+      "money": "기분 좋은 소비라도 예산을 먼저 정해두면 끝까지 개운해요.",
+      "advice": "오늘 가장 하고 싶었던 일 한 가지를 첫 순서로 올려보세요."
+    },
+    "en": {
+      "name": "Ho-Oh",
+      "energy": "The energy of celebratory spark",
+      "title": "You don’t need to hide your excitement today.",
+      "message": "A small spark of enthusiasm travels farther than you expect. Lightly stepping toward what excites you can open a bright new rhythm.",
+      "love": "Share your warmth openly instead of holding it back.",
+      "work": "Start with the task that genuinely sparks your interest to build momentum.",
+      "money": "Even a joyful treat feels better when you set a comfortable limit first.",
+      "advice": "Put one thing you truly look forward to at the top of your day."
+    }
+  },
+  {
+    "id": "30th-013",
+    "ko": {
+      "name": "비크티니",
+      "energy": "작은 용기의 에너지",
+      "title": "완벽한 순간보다, 첫걸음이 먼저예요.",
+      "message": "마음속에 미뤄둔 일이 있다면 오늘은 작게 시작해보세요. 비크티니의 불꽃처럼 열정은 행동할 때 살아나요. 속도보다 방향을 확인하며 움직여도 충분해요.",
+      "love": "마음을 솔직히 표현하되 상대의 속도도 존중해주세요.",
+      "work": "가장 중요한 일 하나를 정하고, 첫 10분만 집중해보세요.",
+      "money": "의욕에 앞선 큰 소비는 잠시 미뤄보세요. 필요한 것부터 챙겨요.",
+      "advice": "미뤄둔 일의 첫 단계만 끝내보세요."
+    },
+    "en": {
+      "name": "Victini",
+      "energy": "The energy of courage",
+      "title": "The first step matters more than perfect timing.",
+      "message": "Start small with something you’ve been putting off. Like Victini’s flame, enthusiasm comes alive through action. You can move gently and still move forward.",
+      "love": "Be honest about your feelings while respecting the other person’s pace.",
+      "work": "Choose one important task and give it your first ten focused minutes.",
+      "money": "Let big impulse purchases wait. Take care of the essentials first.",
+      "advice": "Complete just the first step of a task you’ve been avoiding."
+    }
+  },
+  {
+    "id": "30th-014",
+    "ko": {
+      "name": "레시라무",
+      "energy": "축제의 불꽃 에너지",
+      "title": "설레는 마음을 숨기지 않아도 괜찮아요.",
+      "message": "오늘의 작은 호기심과 열정은 생각보다 멀리까지 빛을 전해요. 망설이던 일에 가볍게 불씨를 붙여보면 기분 좋은 흐름이 열릴 거예요.",
+      "love": "반가운 마음은 아끼지 말고 따뜻하게 표현해보세요.",
+      "work": "가장 기대되는 일부터 시작하면 나머지 일에도 자연스레 속도가 붙어요.",
+      "money": "기분 좋은 소비라도 예산을 먼저 정해두면 끝까지 개운해요.",
+      "advice": "오늘 가장 하고 싶었던 일 한 가지를 첫 순서로 올려보세요."
+    },
+    "en": {
+      "name": "Reshiram",
+      "energy": "The energy of celebratory spark",
+      "title": "You don’t need to hide your excitement today.",
+      "message": "A small spark of enthusiasm travels farther than you expect. Lightly stepping toward what excites you can open a bright new rhythm.",
+      "love": "Share your warmth openly instead of holding it back.",
+      "work": "Start with the task that genuinely sparks your interest to build momentum.",
+      "money": "Even a joyful treat feels better when you set a comfortable limit first.",
+      "advice": "Put one thing you truly look forward to at the top of your day."
+    }
+  },
+  {
+    "id": "30th-015",
+    "ko": {
+      "name": "뜨아거 ex",
+      "energy": "축제의 불꽃 에너지",
+      "title": "설레는 마음을 숨기지 않아도 괜찮아요.",
+      "message": "오늘의 작은 호기심과 열정은 생각보다 멀리까지 빛을 전해요. 망설이던 일에 가볍게 불씨를 붙여보면 기분 좋은 흐름이 열릴 거예요.",
+      "love": "반가운 마음은 아끼지 말고 따뜻하게 표현해보세요.",
+      "work": "가장 기대되는 일부터 시작하면 나머지 일에도 자연스레 속도가 붙어요.",
+      "money": "기분 좋은 소비라도 예산을 먼저 정해두면 끝까지 개운해요.",
+      "advice": "오늘 가장 하고 싶었던 일 한 가지를 첫 순서로 올려보세요."
+    },
+    "en": {
+      "name": "Fuecoco ex",
+      "energy": "The energy of celebratory spark",
+      "title": "You don’t need to hide your excitement today.",
+      "message": "A small spark of enthusiasm travels farther than you expect. Lightly stepping toward what excites you can open a bright new rhythm.",
+      "love": "Share your warmth openly instead of holding it back.",
+      "work": "Start with the task that genuinely sparks your interest to build momentum.",
+      "money": "Even a joyful treat feels better when you set a comfortable limit first.",
+      "advice": "Put one thing you truly look forward to at the top of your day."
+    }
+  },
+  {
+    "id": "30th-016",
+    "ko": {
+      "name": "야돈",
+      "energy": "깊은 집중의 에너지",
+      "title": "당신의 생각을 믿되, 새로운 시선도 남겨둬요.",
+      "message": "오늘은 한 가지에 깊이 집중하기 좋은 분위기를 만들어보세요. 자신만의 생각을 정리한 뒤 다른 관점도 들어보면 더 균형 있는 답을 찾을 수 있어요. 강함은 유연함과도 함께해요.",
+      "love": "마음을 단정 짓기 전에 상대의 이야기를 끝까지 들어봐요.",
+      "work": "방해 요소를 하나 줄이고 중요한 문제에 차분히 집중해요.",
+      "money": "느낌만으로 결정하지 말고 필요한 정보를 확인해보세요.",
+      "advice": "20분 동안 한 가지 일만 하는 시간을 만들어보세요."
+    },
+    "en": {
+      "name": "Slowpoke",
+      "energy": "The energy of focus",
+      "title": "Trust your thinking, and leave room for another view.",
+      "message": "Create a little space to focus deeply on one thing today. Sort out your own thoughts, then listen to another perspective for a more balanced answer. Strength can be flexible too.",
+      "love": "Hear the whole story before deciding what someone means.",
+      "work": "Remove one distraction and give an important problem calm attention.",
+      "money": "Check the information you need instead of deciding on a feeling alone.",
+      "advice": "Make twenty minutes for doing just one thing."
+    }
+  },
+  {
+    "id": "30th-017",
+    "ko": {
+      "name": "라프라스",
+      "energy": "단단한 안정의 에너지",
+      "title": "당신의 페이스를 지키는 것도 능력이에요.",
+      "message": "주변이 바쁘게 움직여도 같은 속도로 달릴 필요는 없어요. 차분하게 우선순위를 정하고 할 수 있는 만큼만 해보세요. 오늘의 힘은 안정감에서 나와요.",
+      "love": "편하게 곁에 있어주는 시간이 관계에 힘을 더해줘요.",
+      "work": "해야 할 일과 나중에 해도 되는 일을 나눠보세요.",
+      "money": "예산 한도를 먼저 정하면 불필요한 고민이 줄어들어요.",
+      "advice": "오늘 할 일 세 가지만 적고, 하나씩 진행해보세요."
+    },
+    "en": {
+      "name": "Lapras",
+      "energy": "The energy of stability",
+      "title": "Keeping your own pace is a strength.",
+      "message": "You don’t need to match everyone else’s speed. Set calm priorities and work within your capacity. Today’s strength comes from feeling steady, not hurried.",
+      "love": "Comfortable time together can be its own kind of care.",
+      "work": "Separate what needs doing now from what can wait.",
+      "money": "Set a spending limit first to make everyday choices easier.",
+      "advice": "Write down three priorities and tackle them one at a time."
+    }
+  },
+  {
+    "id": "30th-018",
+    "ko": {
+      "name": "프리져",
+      "energy": "깊은 집중의 에너지",
+      "title": "당신의 생각을 믿되, 새로운 시선도 남겨둬요.",
+      "message": "오늘은 한 가지에 깊이 집중하기 좋은 분위기를 만들어보세요. 자신만의 생각을 정리한 뒤 다른 관점도 들어보면 더 균형 있는 답을 찾을 수 있어요. 강함은 유연함과도 함께해요.",
+      "love": "마음을 단정 짓기 전에 상대의 이야기를 끝까지 들어봐요.",
+      "work": "방해 요소를 하나 줄이고 중요한 문제에 차분히 집중해요.",
+      "money": "느낌만으로 결정하지 말고 필요한 정보를 확인해보세요.",
+      "advice": "20분 동안 한 가지 일만 하는 시간을 만들어보세요."
+    },
+    "en": {
+      "name": "Articuno",
+      "energy": "The energy of focus",
+      "title": "Trust your thinking, and leave room for another view.",
+      "message": "Create a little space to focus deeply on one thing today. Sort out your own thoughts, then listen to another perspective for a more balanced answer. Strength can be flexible too.",
+      "love": "Hear the whole story before deciding what someone means.",
+      "work": "Remove one distraction and give an important problem calm attention.",
+      "money": "Check the information you need instead of deciding on a feeling alone.",
+      "advice": "Make twenty minutes for doing just one thing."
+    }
+  },
+  {
+    "id": "30th-019",
+    "ko": {
+      "name": "가이오가",
+      "energy": "맑은 파도의 에너지",
+      "title": "부드러운 흐름이 생각보다 멀리 데려다줘요.",
+      "message": "억지로 밀어붙이지 않아도 괜찮아요. 물결이 길을 찾듯 지금 상황에 맞춰 한 템포 유연하게 움직이면 의외의 편안한 답을 만나게 돼요.",
+      "love": "조언보다 공감 한마디가 관계를 훨씬 부드럽게 풀어줘요.",
+      "work": "막힌 구간에서는 잠깐 물러나 다른 각도에서 바라보면 해법이 보여요.",
+      "money": "급하게 결정하지 않고 하루만 여유를 두면 더 현명한 선택이 가능해요.",
+      "advice": "따뜻하거나 시원한 물 한 잔을 천천히 마시며 숨을 고르세요."
+    },
+    "en": {
+      "name": "Kyogre",
+      "energy": "The energy of clear tides",
+      "title": "A gentle current can carry you farther than force.",
+      "message": "You don’t have to push against every obstacle. Like water finding its path, staying flexible invites a calmer, smarter answer.",
+      "love": "A little empathy eases tension faster than quick advice.",
+      "work": "Step back from a stuck point and look at it from a fresh angle.",
+      "money": "Giving a purchase one extra day to settle leads to wiser choices.",
+      "advice": "Pause with a glass of water and take three unhurried breaths."
+    }
+  },
+  {
+    "id": "30th-020",
+    "ko": {
+      "name": "펄기아",
+      "energy": "맑은 파도의 에너지",
+      "title": "부드러운 흐름이 생각보다 멀리 데려다줘요.",
+      "message": "억지로 밀어붙이지 않아도 괜찮아요. 물결이 길을 찾듯 지금 상황에 맞춰 한 템포 유연하게 움직이면 의외의 편안한 답을 만나게 돼요.",
+      "love": "조언보다 공감 한마디가 관계를 훨씬 부드럽게 풀어줘요.",
+      "work": "막힌 구간에서는 잠깐 물러나 다른 각도에서 바라보면 해법이 보여요.",
+      "money": "급하게 결정하지 않고 하루만 여유를 두면 더 현명한 선택이 가능해요.",
+      "advice": "따뜻하거나 시원한 물 한 잔을 천천히 마시며 숨을 고르세요."
+    },
+    "en": {
+      "name": "Palkia",
+      "energy": "The energy of clear tides",
+      "title": "A gentle current can carry you farther than force.",
+      "message": "You don’t have to push against every obstacle. Like water finding its path, staying flexible invites a calmer, smarter answer.",
+      "love": "A little empathy eases tension faster than quick advice.",
+      "work": "Step back from a stuck point and look at it from a fresh angle.",
+      "money": "Giving a purchase one extra day to settle leads to wiser choices.",
+      "advice": "Pause with a glass of water and take three unhurried breaths."
+    }
+  },
+  {
+    "id": "30th-021",
+    "ko": {
+      "name": "개굴닌자 ex",
+      "energy": "맑은 파도의 에너지",
+      "title": "부드러운 흐름이 생각보다 멀리 데려다줘요.",
+      "message": "억지로 밀어붙이지 않아도 괜찮아요. 물결이 길을 찾듯 지금 상황에 맞춰 한 템포 유연하게 움직이면 의외의 편안한 답을 만나게 돼요.",
+      "love": "조언보다 공감 한마디가 관계를 훨씬 부드럽게 풀어줘요.",
+      "work": "막힌 구간에서는 잠깐 물러나 다른 각도에서 바라보면 해법이 보여요.",
+      "money": "급하게 결정하지 않고 하루만 여유를 두면 더 현명한 선택이 가능해요.",
+      "advice": "따뜻하거나 시원한 물 한 잔을 천천히 마시며 숨을 고르세요."
+    },
+    "en": {
+      "name": "Greninja ex",
+      "energy": "The energy of clear tides",
+      "title": "A gentle current can carry you farther than force.",
+      "message": "You don’t have to push against every obstacle. Like water finding its path, staying flexible invites a calmer, smarter answer.",
+      "love": "A little empathy eases tension faster than quick advice.",
+      "work": "Step back from a stuck point and look at it from a fresh angle.",
+      "money": "Giving a purchase one extra day to settle leads to wiser choices.",
+      "advice": "Pause with a glass of water and take three unhurried breaths."
+    }
+  },
+  {
+    "id": "30th-022",
+    "ko": {
+      "name": "약어리",
+      "energy": "단단한 안정의 에너지",
+      "title": "당신의 페이스를 지키는 것도 능력이에요.",
+      "message": "주변이 바쁘게 움직여도 같은 속도로 달릴 필요는 없어요. 차분하게 우선순위를 정하고 할 수 있는 만큼만 해보세요. 오늘의 힘은 안정감에서 나와요.",
+      "love": "편하게 곁에 있어주는 시간이 관계에 힘을 더해줘요.",
+      "work": "해야 할 일과 나중에 해도 되는 일을 나눠보세요.",
+      "money": "예산 한도를 먼저 정하면 불필요한 고민이 줄어들어요.",
+      "advice": "오늘 할 일 세 가지만 적고, 하나씩 진행해보세요."
+    },
+    "en": {
+      "name": "Wishiwashi",
+      "energy": "The energy of stability",
+      "title": "Keeping your own pace is a strength.",
+      "message": "You don’t need to match everyone else’s speed. Set calm priorities and work within your capacity. Today’s strength comes from feeling steady, not hurried.",
+      "love": "Comfortable time together can be its own kind of care.",
+      "work": "Separate what needs doing now from what can wait.",
+      "money": "Set a spending limit first to make everyday choices easier.",
+      "advice": "Write down three priorities and tackle them one at a time."
+    }
+  },
+  {
+    "id": "30th-023",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-024",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-025",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-026",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-027",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-028",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-029",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-030",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-031",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-032",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-033",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-034",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-035",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-036",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-037",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-038",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-039",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-040",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-041",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-042",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-043",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-044",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-045",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-046",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-047",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-048",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-049",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-050",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-051",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-052",
+    "ko": {
+      "name": "피카츄",
+      "energy": "30주년 축제의 반짝임",
+      "title": "특별한 피카츄가 오늘의 행운을 축하해줘요.",
+      "message": "오랜 시간 사랑받아온 반짝임처럼, 오늘 하루에도 기분 좋은 우연과 반가운 웃음이 찾아올 예감이에요. 작은 즐거움을 마음껏 누려보세요.",
+      "love": "먼저 건네는 환한 미소와 인사가 최고의 행운 부적이 돼요.",
+      "work": "밝은 에너지로 분위기를 환기하면 좋은 아이디어가 자연스레 모여요.",
+      "money": "나를 기분 좋게 해주는 소소한 보상은 충분히 누려도 괜찮아요.",
+      "advice": "오늘 가장 반가웠던 순간 하나를 기억해 두고 누군가와 나눠보세요."
+    },
+    "en": {
+      "name": "Pikachu",
+      "energy": "30th Celebration sparkle",
+      "title": "A special Pikachu brings celebratory luck to your day.",
+      "message": "Like a timeless spark that never fades, bright coincidences and warm smiles are ready to meet you today. Savor the little joys freely.",
+      "love": "A cheerful hello is your best lucky charm today.",
+      "work": "Your upbeat energy lifts the room and draws fresh ideas together.",
+      "money": "A small, thoughtful treat for yourself is well earned today.",
+      "advice": "Notice one bright moment today and share it with someone you like."
+    }
+  },
+  {
+    "id": "30th-053",
+    "ko": {
+      "name": "피카츄 ex",
+      "energy": "밝은 연결의 에너지",
+      "title": "반가운 인사 하나가 행운을 깨워요.",
+      "message": "오늘은 혼자 잘하려 애쓰기보다 누군가와 마음을 나눠보세요. 짧은 안부나 작은 제안이 평범한 하루에 기분 좋은 전기를 더해줄 수 있어요.",
+      "love": "먼저 가볍게 안부를 건네세요. 부담 없는 대화가 거리를 좁혀줘요.",
+      "work": "아이디어를 혼자 품지 말고 나눠보세요. 함께할 때 더 좋은 답이 보여요.",
+      "money": "작은 지출이 모이지 않도록, 결제 전에 한 번만 더 살펴보세요.",
+      "advice": "고마웠던 사람에게 짧은 메시지를 보내보세요."
+    },
+    "en": {
+      "name": "Pikachu ex",
+      "energy": "The energy of connection",
+      "title": "A little hello can spark something good.",
+      "message": "You don’t have to do everything alone today. A warm check-in or a small invitation could add a welcome spark to an ordinary day.",
+      "love": "Make the first move with a friendly hello. Keep the conversation light.",
+      "work": "Share the idea you’ve been keeping to yourself. A fresh perspective may help.",
+      "money": "Small purchases add up. Take one extra look before you pay.",
+      "advice": "Send a short thank-you message to someone you appreciate."
+    }
+  },
+  {
+    "id": "30th-054",
+    "ko": {
+      "name": "피카츄 ex",
+      "energy": "밝은 연결의 에너지",
+      "title": "반가운 인사 하나가 행운을 깨워요.",
+      "message": "오늘은 혼자 잘하려 애쓰기보다 누군가와 마음을 나눠보세요. 짧은 안부나 작은 제안이 평범한 하루에 기분 좋은 전기를 더해줄 수 있어요.",
+      "love": "먼저 가볍게 안부를 건네세요. 부담 없는 대화가 거리를 좁혀줘요.",
+      "work": "아이디어를 혼자 품지 말고 나눠보세요. 함께할 때 더 좋은 답이 보여요.",
+      "money": "작은 지출이 모이지 않도록, 결제 전에 한 번만 더 살펴보세요.",
+      "advice": "고마웠던 사람에게 짧은 메시지를 보내보세요."
+    },
+    "en": {
+      "name": "Pikachu ex",
+      "energy": "The energy of connection",
+      "title": "A little hello can spark something good.",
+      "message": "You don’t have to do everything alone today. A warm check-in or a small invitation could add a welcome spark to an ordinary day.",
+      "love": "Make the first move with a friendly hello. Keep the conversation light.",
+      "work": "Share the idea you’ve been keeping to yourself. A fresh perspective may help.",
+      "money": "Small purchases add up. Take one extra look before you pay.",
+      "advice": "Send a short thank-you message to someone you appreciate."
+    }
+  },
+  {
+    "id": "30th-055",
+    "ko": {
+      "name": "썬더",
+      "energy": "단단한 의지의 에너지",
+      "title": "작은 약속을 지키며 자신감을 쌓아봐요.",
+      "message": "크게 이기려 애쓰기보다 오늘 할 수 있는 한 가지에 힘을 모아보세요. 지키기 쉬운 목표를 정하고 끝까지 마무리하면, 다음 걸음도 조금 더 단단해질 수 있어요.",
+      "love": "맞고 틀림을 가리기보다 서로의 마음을 이해하는 데 집중해요.",
+      "work": "어려운 일을 작은 단계로 나누고, 첫 단계부터 해보세요.",
+      "money": "즉흥적인 선택보다 미리 정한 소비 기준을 지켜보세요.",
+      "advice": "오늘 지킬 수 있는 작은 약속 하나를 적어보세요."
+    },
+    "en": {
+      "name": "Zapdos",
+      "energy": "The energy of resolve",
+      "title": "Build confidence by keeping one small promise.",
+      "message": "Rather than trying to win big, bring your energy to one manageable thing today. Set an achievable goal and finish it. A small promise kept can make the next step feel steadier.",
+      "love": "Focus on understanding each other rather than deciding who is right.",
+      "work": "Break a difficult task into small steps, then begin with the first.",
+      "money": "Keep to a spending guideline you set before the impulse arrives.",
+      "advice": "Write down one small promise you can keep today."
+    }
+  },
+  {
+    "id": "30th-056",
+    "ko": {
+      "name": "제크로무",
+      "energy": "반짝이는 영감의 에너지",
+      "title": "스쳐 지나가는 아이디어에 행운이 숨어 있어요.",
+      "message": "평범한 순간에 문득 떠오른 생각이나 우연한 대화가 오늘의 작은 보물이 될 수 있어요. 잊기 전에 가볍게 메모해두면 곧 쓸모가 생길 거예요.",
+      "love": "짧고 유쾌한 메시지 하나가 상대의 하루를 환하게 밝혀줘요.",
+      "work": "새로운 방식을 짧게 실험해보기 딱 좋은 날이에요. 가볍게 시도해보세요.",
+      "money": "작은 혜택이나 포인트, 놓치고 있던 할인을 챙기기 좋은 흐름이에요.",
+      "advice": "오늘 떠오른 좋은 생각 한 줄을 메모장에 바로 적어두세요."
+    },
+    "en": {
+      "name": "Zekrom",
+      "energy": "The energy of bright inspiration",
+      "title": "A fleeting idea may hold today’s lucky spark.",
+      "message": "A sudden thought or casual chat could turn into a tiny gem today. Jot it down before it slips away—it may come in handy sooner than you think.",
+      "love": "A short, playful message can brighten someone’s entire afternoon.",
+      "work": "It’s a great day to run a small, low-stakes experiment with a new approach.",
+      "money": "Keep an eye out for small perks, rewards, or savings you already have.",
+      "advice": "Capture one bright thought in a quick note before it fades."
+    }
+  },
+  {
+    "id": "30th-057",
+    "ko": {
+      "name": "제라오라",
+      "energy": "반짝이는 영감의 에너지",
+      "title": "스쳐 지나가는 아이디어에 행운이 숨어 있어요.",
+      "message": "평범한 순간에 문득 떠오른 생각이나 우연한 대화가 오늘의 작은 보물이 될 수 있어요. 잊기 전에 가볍게 메모해두면 곧 쓸모가 생길 거예요.",
+      "love": "짧고 유쾌한 메시지 하나가 상대의 하루를 환하게 밝혀줘요.",
+      "work": "새로운 방식을 짧게 실험해보기 딱 좋은 날이에요. 가볍게 시도해보세요.",
+      "money": "작은 혜택이나 포인트, 놓치고 있던 할인을 챙기기 좋은 흐름이에요.",
+      "advice": "오늘 떠오른 좋은 생각 한 줄을 메모장에 바로 적어두세요."
+    },
+    "en": {
+      "name": "Zeraora",
+      "energy": "The energy of bright inspiration",
+      "title": "A fleeting idea may hold today’s lucky spark.",
+      "message": "A sudden thought or casual chat could turn into a tiny gem today. Jot it down before it slips away—it may come in handy sooner than you think.",
+      "love": "A short, playful message can brighten someone’s entire afternoon.",
+      "work": "It’s a great day to run a small, low-stakes experiment with a new approach.",
+      "money": "Keep an eye out for small perks, rewards, or savings you already have.",
+      "advice": "Capture one bright thought in a quick note before it fades."
+    }
+  },
+  {
+    "id": "30th-058",
+    "ko": {
+      "name": "일레즌",
+      "energy": "밝은 연결의 에너지",
+      "title": "반가운 인사 하나가 행운을 깨워요.",
+      "message": "오늘은 혼자 잘하려 애쓰기보다 누군가와 마음을 나눠보세요. 짧은 안부나 작은 제안이 평범한 하루에 기분 좋은 전기를 더해줄 수 있어요.",
+      "love": "먼저 가볍게 안부를 건네세요. 부담 없는 대화가 거리를 좁혀줘요.",
+      "work": "아이디어를 혼자 품지 말고 나눠보세요. 함께할 때 더 좋은 답이 보여요.",
+      "money": "작은 지출이 모이지 않도록, 결제 전에 한 번만 더 살펴보세요.",
+      "advice": "고마웠던 사람에게 짧은 메시지를 보내보세요."
+    },
+    "en": {
+      "name": "Toxel",
+      "energy": "The energy of connection",
+      "title": "A little hello can spark something good.",
+      "message": "You don’t have to do everything alone today. A warm check-in or a small invitation could add a welcome spark to an ordinary day.",
+      "love": "Make the first move with a friendly hello. Keep the conversation light.",
+      "work": "Share the idea you’ve been keeping to yourself. A fresh perspective may help.",
+      "money": "Small purchases add up. Take one extra look before you pay.",
+      "advice": "Send a short thank-you message to someone you appreciate."
+    }
+  },
+  {
+    "id": "30th-059",
+    "ko": {
+      "name": "스트린더",
+      "energy": "밝은 연결의 에너지",
+      "title": "반가운 인사 하나가 행운을 깨워요.",
+      "message": "오늘은 혼자 잘하려 애쓰기보다 누군가와 마음을 나눠보세요. 짧은 안부나 작은 제안이 평범한 하루에 기분 좋은 전기를 더해줄 수 있어요.",
+      "love": "먼저 가볍게 안부를 건네세요. 부담 없는 대화가 거리를 좁혀줘요.",
+      "work": "아이디어를 혼자 품지 말고 나눠보세요. 함께할 때 더 좋은 답이 보여요.",
+      "money": "작은 지출이 모이지 않도록, 결제 전에 한 번만 더 살펴보세요.",
+      "advice": "고마웠던 사람에게 짧은 메시지를 보내보세요."
+    },
+    "en": {
+      "name": "Toxtricity",
+      "energy": "The energy of connection",
+      "title": "A little hello can spark something good.",
+      "message": "You don’t have to do everything alone today. A warm check-in or a small invitation could add a welcome spark to an ordinary day.",
+      "love": "Make the first move with a friendly hello. Keep the conversation light.",
+      "work": "Share the idea you’ve been keeping to yourself. A fresh perspective may help.",
+      "money": "Small purchases add up. Take one extra look before you pay.",
+      "advice": "Send a short thank-you message to someone you appreciate."
+    }
+  },
+  {
+    "id": "30th-060",
+    "ko": {
+      "name": "스트린더",
+      "energy": "밝은 연결의 에너지",
+      "title": "반가운 인사 하나가 행운을 깨워요.",
+      "message": "오늘은 혼자 잘하려 애쓰기보다 누군가와 마음을 나눠보세요. 짧은 안부나 작은 제안이 평범한 하루에 기분 좋은 전기를 더해줄 수 있어요.",
+      "love": "먼저 가볍게 안부를 건네세요. 부담 없는 대화가 거리를 좁혀줘요.",
+      "work": "아이디어를 혼자 품지 말고 나눠보세요. 함께할 때 더 좋은 답이 보여요.",
+      "money": "작은 지출이 모이지 않도록, 결제 전에 한 번만 더 살펴보세요.",
+      "advice": "고마웠던 사람에게 짧은 메시지를 보내보세요."
+    },
+    "en": {
+      "name": "Toxtricity",
+      "energy": "The energy of connection",
+      "title": "A little hello can spark something good.",
+      "message": "You don’t have to do everything alone today. A warm check-in or a small invitation could add a welcome spark to an ordinary day.",
+      "love": "Make the first move with a friendly hello. Keep the conversation light.",
+      "work": "Share the idea you’ve been keeping to yourself. A fresh perspective may help.",
+      "money": "Small purchases add up. Take one extra look before you pay.",
+      "advice": "Send a short thank-you message to someone you appreciate."
+    }
+  },
+  {
+    "id": "30th-061",
+    "ko": {
+      "name": "모르페코",
+      "energy": "반짝이는 영감의 에너지",
+      "title": "스쳐 지나가는 아이디어에 행운이 숨어 있어요.",
+      "message": "평범한 순간에 문득 떠오른 생각이나 우연한 대화가 오늘의 작은 보물이 될 수 있어요. 잊기 전에 가볍게 메모해두면 곧 쓸모가 생길 거예요.",
+      "love": "짧고 유쾌한 메시지 하나가 상대의 하루를 환하게 밝혀줘요.",
+      "work": "새로운 방식을 짧게 실험해보기 딱 좋은 날이에요. 가볍게 시도해보세요.",
+      "money": "작은 혜택이나 포인트, 놓치고 있던 할인을 챙기기 좋은 흐름이에요.",
+      "advice": "오늘 떠오른 좋은 생각 한 줄을 메모장에 바로 적어두세요."
+    },
+    "en": {
+      "name": "Morpeko",
+      "energy": "The energy of bright inspiration",
+      "title": "A fleeting idea may hold today’s lucky spark.",
+      "message": "A sudden thought or casual chat could turn into a tiny gem today. Jot it down before it slips away—it may come in handy sooner than you think.",
+      "love": "A short, playful message can brighten someone’s entire afternoon.",
+      "work": "It’s a great day to run a small, low-stakes experiment with a new approach.",
+      "money": "Keep an eye out for small perks, rewards, or savings you already have.",
+      "advice": "Capture one bright thought in a quick note before it fades."
+    }
+  },
+  {
+    "id": "30th-062",
+    "ko": {
+      "name": "미라이돈",
+      "energy": "반짝이는 영감의 에너지",
+      "title": "스쳐 지나가는 아이디어에 행운이 숨어 있어요.",
+      "message": "평범한 순간에 문득 떠오른 생각이나 우연한 대화가 오늘의 작은 보물이 될 수 있어요. 잊기 전에 가볍게 메모해두면 곧 쓸모가 생길 거예요.",
+      "love": "짧고 유쾌한 메시지 하나가 상대의 하루를 환하게 밝혀줘요.",
+      "work": "새로운 방식을 짧게 실험해보기 딱 좋은 날이에요. 가볍게 시도해보세요.",
+      "money": "작은 혜택이나 포인트, 놓치고 있던 할인을 챙기기 좋은 흐름이에요.",
+      "advice": "오늘 떠오른 좋은 생각 한 줄을 메모장에 바로 적어두세요."
+    },
+    "en": {
+      "name": "Miraidon",
+      "energy": "The energy of bright inspiration",
+      "title": "A fleeting idea may hold today’s lucky spark.",
+      "message": "A sudden thought or casual chat could turn into a tiny gem today. Jot it down before it slips away—it may come in handy sooner than you think.",
+      "love": "A short, playful message can brighten someone’s entire afternoon.",
+      "work": "It’s a great day to run a small, low-stakes experiment with a new approach.",
+      "money": "Keep an eye out for small perks, rewards, or savings you already have.",
+      "advice": "Capture one bright thought in a quick note before it fades."
+    }
+  },
+  {
+    "id": "30th-063",
+    "ko": {
+      "name": "뮤츠",
+      "energy": "깊은 집중의 에너지",
+      "title": "당신의 생각을 믿되, 새로운 시선도 남겨둬요.",
+      "message": "오늘은 한 가지에 깊이 집중하기 좋은 분위기를 만들어보세요. 자신만의 생각을 정리한 뒤 다른 관점도 들어보면 더 균형 있는 답을 찾을 수 있어요. 강함은 유연함과도 함께해요.",
+      "love": "마음을 단정 짓기 전에 상대의 이야기를 끝까지 들어봐요.",
+      "work": "방해 요소를 하나 줄이고 중요한 문제에 차분히 집중해요.",
+      "money": "느낌만으로 결정하지 말고 필요한 정보를 확인해보세요.",
+      "advice": "20분 동안 한 가지 일만 하는 시간을 만들어보세요."
+    },
+    "en": {
+      "name": "Mewtwo",
+      "energy": "The energy of focus",
+      "title": "Trust your thinking, and leave room for another view.",
+      "message": "Create a little space to focus deeply on one thing today. Sort out your own thoughts, then listen to another perspective for a more balanced answer. Strength can be flexible too.",
+      "love": "Hear the whole story before deciding what someone means.",
+      "work": "Remove one distraction and give an important problem calm attention.",
+      "money": "Check the information you need instead of deciding on a feeling alone.",
+      "advice": "Make twenty minutes for doing just one thing."
+    }
+  },
+  {
+    "id": "30th-064",
+    "ko": {
+      "name": "뮤츠 ex",
+      "energy": "깊은 집중의 에너지",
+      "title": "당신의 생각을 믿되, 새로운 시선도 남겨둬요.",
+      "message": "오늘은 한 가지에 깊이 집중하기 좋은 분위기를 만들어보세요. 자신만의 생각을 정리한 뒤 다른 관점도 들어보면 더 균형 있는 답을 찾을 수 있어요. 강함은 유연함과도 함께해요.",
+      "love": "마음을 단정 짓기 전에 상대의 이야기를 끝까지 들어봐요.",
+      "work": "방해 요소를 하나 줄이고 중요한 문제에 차분히 집중해요.",
+      "money": "느낌만으로 결정하지 말고 필요한 정보를 확인해보세요.",
+      "advice": "20분 동안 한 가지 일만 하는 시간을 만들어보세요."
+    },
+    "en": {
+      "name": "Mewtwo ex",
+      "energy": "The energy of focus",
+      "title": "Trust your thinking, and leave room for another view.",
+      "message": "Create a little space to focus deeply on one thing today. Sort out your own thoughts, then listen to another perspective for a more balanced answer. Strength can be flexible too.",
+      "love": "Hear the whole story before deciding what someone means.",
+      "work": "Remove one distraction and give an important problem calm attention.",
+      "money": "Check the information you need instead of deciding on a feeling alone.",
+      "advice": "Make twenty minutes for doing just one thing."
+    }
+  },
+  {
+    "id": "30th-065",
+    "ko": {
+      "name": "뮤",
+      "energy": "가벼운 호기심의 에너지",
+      "title": "작은 궁금증이 새로운 즐거움의 시작이에요.",
+      "message": "익숙한 방식만 고집하지 않아도 괜찮아요. 오늘은 부담 없이 다른 길, 다른 음악, 다른 아이디어를 만나보세요. 정답을 찾기보다 즐겁게 알아가는 마음이 잘 어울려요.",
+      "love": "함께 새로운 이야깃거리나 취미를 발견해보세요.",
+      "work": "한 가지 다른 방법을 시험해보고 결과를 비교해보세요.",
+      "money": "새로운 취미는 큰 장비보다 작은 체험으로 시작해요.",
+      "advice": "평소와 다른 노래 한 곡을 들어보세요."
+    },
+    "en": {
+      "name": "Mew",
+      "energy": "The energy of curiosity",
+      "title": "A little curiosity can lead to a new delight.",
+      "message": "You don’t have to stick to the familiar today. Try another route, another song, or another idea without pressure. Enjoy exploring instead of chasing the perfect answer.",
+      "love": "Discover a new conversation topic or a hobby together.",
+      "work": "Test one different approach and compare what you learn.",
+      "money": "Start a new hobby with a small experience, not expensive equipment.",
+      "advice": "Listen to one song outside your usual rotation."
+    }
+  },
+  {
+    "id": "30th-066",
+    "ko": {
+      "name": "뮤 ex",
+      "energy": "가벼운 호기심의 에너지",
+      "title": "작은 궁금증이 새로운 즐거움의 시작이에요.",
+      "message": "익숙한 방식만 고집하지 않아도 괜찮아요. 오늘은 부담 없이 다른 길, 다른 음악, 다른 아이디어를 만나보세요. 정답을 찾기보다 즐겁게 알아가는 마음이 잘 어울려요.",
+      "love": "함께 새로운 이야깃거리나 취미를 발견해보세요.",
+      "work": "한 가지 다른 방법을 시험해보고 결과를 비교해보세요.",
+      "money": "새로운 취미는 큰 장비보다 작은 체험으로 시작해요.",
+      "advice": "평소와 다른 노래 한 곡을 들어보세요."
+    },
+    "en": {
+      "name": "Mew ex",
+      "energy": "The energy of curiosity",
+      "title": "A little curiosity can lead to a new delight.",
+      "message": "You don’t have to stick to the familiar today. Try another route, another song, or another idea without pressure. Enjoy exploring instead of chasing the perfect answer.",
+      "love": "Discover a new conversation topic or a hobby together.",
+      "work": "Test one different approach and compare what you learn.",
+      "money": "Start a new hobby with a small experience, not expensive equipment.",
+      "advice": "Listen to one song outside your usual rotation."
+    }
+  },
+  {
+    "id": "30th-067",
+    "ko": {
+      "name": "마릴",
+      "energy": "별빛 직감의 에너지",
+      "title": "마음이 먼저 알아챈 힌트를 믿어봐요.",
+      "message": "복잡하게 따져보기 전에 내 안의 조용한 느낌에 귀 기울여보세요. 오늘은 차분한 통찰과 신비로운 타이밍이 당신 편에 서 줄 거예요.",
+      "love": "말 사이의 여백과 표정에서 상대의 진심을 부드럽게 읽어낼 수 있어요.",
+      "work": "조용한 환경에서 혼자 집중하는 짧은 시간이 큰 돌파구를 만들어줘요.",
+      "money": "정보를 한 번 더 살펴보면 숨겨진 좋은 조건을 발견할 수 있어요.",
+      "advice": "잠시 화면을 내려놓고 오늘의 기분을 한 단어로 떠올려보세요."
+    },
+    "en": {
+      "name": "Marill",
+      "energy": "The energy of starlit intuition",
+      "title": "Trust the quiet hint your heart noticed first.",
+      "message": "Before overthinking every detail, listen to your calm inner sense. Quiet insight and gentle timing are on your side today.",
+      "love": "You can read the warmth between the lines with extra clarity today.",
+      "work": "A short pocket of quiet, uninterrupted focus can unlock a big breakthrough.",
+      "money": "Reading the fine print carefully may reveal a better option.",
+      "advice": "Step away from screens for five minutes and check in with how you feel."
+    }
+  },
+  {
+    "id": "30th-068",
+    "ko": {
+      "name": "마릴리",
+      "energy": "별빛 직감의 에너지",
+      "title": "마음이 먼저 알아챈 힌트를 믿어봐요.",
+      "message": "복잡하게 따져보기 전에 내 안의 조용한 느낌에 귀 기울여보세요. 오늘은 차분한 통찰과 신비로운 타이밍이 당신 편에 서 줄 거예요.",
+      "love": "말 사이의 여백과 표정에서 상대의 진심을 부드럽게 읽어낼 수 있어요.",
+      "work": "조용한 환경에서 혼자 집중하는 짧은 시간이 큰 돌파구를 만들어줘요.",
+      "money": "정보를 한 번 더 살펴보면 숨겨진 좋은 조건을 발견할 수 있어요.",
+      "advice": "잠시 화면을 내려놓고 오늘의 기분을 한 단어로 떠올려보세요."
+    },
+    "en": {
+      "name": "Azumarill",
+      "energy": "The energy of starlit intuition",
+      "title": "Trust the quiet hint your heart noticed first.",
+      "message": "Before overthinking every detail, listen to your calm inner sense. Quiet insight and gentle timing are on your side today.",
+      "love": "You can read the warmth between the lines with extra clarity today.",
+      "work": "A short pocket of quiet, uninterrupted focus can unlock a big breakthrough.",
+      "money": "Reading the fine print carefully may reveal a better option.",
+      "advice": "Step away from screens for five minutes and check in with how you feel."
+    }
+  },
+  {
+    "id": "30th-069",
+    "ko": {
+      "name": "에브이",
+      "energy": "가벼운 호기심의 에너지",
+      "title": "작은 궁금증이 새로운 즐거움의 시작이에요.",
+      "message": "익숙한 방식만 고집하지 않아도 괜찮아요. 오늘은 부담 없이 다른 길, 다른 음악, 다른 아이디어를 만나보세요. 정답을 찾기보다 즐겁게 알아가는 마음이 잘 어울려요.",
+      "love": "함께 새로운 이야깃거리나 취미를 발견해보세요.",
+      "work": "한 가지 다른 방법을 시험해보고 결과를 비교해보세요.",
+      "money": "새로운 취미는 큰 장비보다 작은 체험으로 시작해요.",
+      "advice": "평소와 다른 노래 한 곡을 들어보세요."
+    },
+    "en": {
+      "name": "Espeon",
+      "energy": "The energy of curiosity",
+      "title": "A little curiosity can lead to a new delight.",
+      "message": "You don’t have to stick to the familiar today. Try another route, another song, or another idea without pressure. Enjoy exploring instead of chasing the perfect answer.",
+      "love": "Discover a new conversation topic or a hobby together.",
+      "work": "Test one different approach and compare what you learn.",
+      "money": "Start a new hobby with a small experience, not expensive equipment.",
+      "advice": "Listen to one song outside your usual rotation."
+    }
+  },
+  {
+    "id": "30th-070",
+    "ko": {
+      "name": "에브이 ex",
+      "energy": "가벼운 호기심의 에너지",
+      "title": "작은 궁금증이 새로운 즐거움의 시작이에요.",
+      "message": "익숙한 방식만 고집하지 않아도 괜찮아요. 오늘은 부담 없이 다른 길, 다른 음악, 다른 아이디어를 만나보세요. 정답을 찾기보다 즐겁게 알아가는 마음이 잘 어울려요.",
+      "love": "함께 새로운 이야깃거리나 취미를 발견해보세요.",
+      "work": "한 가지 다른 방법을 시험해보고 결과를 비교해보세요.",
+      "money": "새로운 취미는 큰 장비보다 작은 체험으로 시작해요.",
+      "advice": "평소와 다른 노래 한 곡을 들어보세요."
+    },
+    "en": {
+      "name": "Espeon ex",
+      "energy": "The energy of curiosity",
+      "title": "A little curiosity can lead to a new delight.",
+      "message": "You don’t have to stick to the familiar today. Try another route, another song, or another idea without pressure. Enjoy exploring instead of chasing the perfect answer.",
+      "love": "Discover a new conversation topic or a hobby together.",
+      "work": "Test one different approach and compare what you learn.",
+      "money": "Start a new hobby with a small experience, not expensive equipment.",
+      "advice": "Listen to one song outside your usual rotation."
+    }
+  },
+  {
+    "id": "30th-071",
+    "ko": {
+      "name": "님피아 ex",
+      "energy": "깊은 집중의 에너지",
+      "title": "당신의 생각을 믿되, 새로운 시선도 남겨둬요.",
+      "message": "오늘은 한 가지에 깊이 집중하기 좋은 분위기를 만들어보세요. 자신만의 생각을 정리한 뒤 다른 관점도 들어보면 더 균형 있는 답을 찾을 수 있어요. 강함은 유연함과도 함께해요.",
+      "love": "마음을 단정 짓기 전에 상대의 이야기를 끝까지 들어봐요.",
+      "work": "방해 요소를 하나 줄이고 중요한 문제에 차분히 집중해요.",
+      "money": "느낌만으로 결정하지 말고 필요한 정보를 확인해보세요.",
+      "advice": "20분 동안 한 가지 일만 하는 시간을 만들어보세요."
+    },
+    "en": {
+      "name": "Sylveon ex",
+      "energy": "The energy of focus",
+      "title": "Trust your thinking, and leave room for another view.",
+      "message": "Create a little space to focus deeply on one thing today. Sort out your own thoughts, then listen to another perspective for a more balanced answer. Strength can be flexible too.",
+      "love": "Hear the whole story before deciding what someone means.",
+      "work": "Remove one distraction and give an important problem calm attention.",
+      "money": "Check the information you need instead of deciding on a feeling alone.",
+      "advice": "Make twenty minutes for doing just one thing."
+    }
+  },
+  {
+    "id": "30th-072",
+    "ko": {
+      "name": "안농",
+      "energy": "별빛 직감의 에너지",
+      "title": "마음이 먼저 알아챈 힌트를 믿어봐요.",
+      "message": "복잡하게 따져보기 전에 내 안의 조용한 느낌에 귀 기울여보세요. 오늘은 차분한 통찰과 신비로운 타이밍이 당신 편에 서 줄 거예요.",
+      "love": "말 사이의 여백과 표정에서 상대의 진심을 부드럽게 읽어낼 수 있어요.",
+      "work": "조용한 환경에서 혼자 집중하는 짧은 시간이 큰 돌파구를 만들어줘요.",
+      "money": "정보를 한 번 더 살펴보면 숨겨진 좋은 조건을 발견할 수 있어요.",
+      "advice": "잠시 화면을 내려놓고 오늘의 기분을 한 단어로 떠올려보세요."
+    },
+    "en": {
+      "name": "Unown",
+      "energy": "The energy of starlit intuition",
+      "title": "Trust the quiet hint your heart noticed first.",
+      "message": "Before overthinking every detail, listen to your calm inner sense. Quiet insight and gentle timing are on your side today.",
+      "love": "You can read the warmth between the lines with extra clarity today.",
+      "work": "A short pocket of quiet, uninterrupted focus can unlock a big breakthrough.",
+      "money": "Reading the fine print carefully may reveal a better option.",
+      "advice": "Step away from screens for five minutes and check in with how you feel."
+    }
+  },
+  {
+    "id": "30th-073",
+    "ko": {
+      "name": "흔들풍손",
+      "energy": "별빛 직감의 에너지",
+      "title": "마음이 먼저 알아챈 힌트를 믿어봐요.",
+      "message": "복잡하게 따져보기 전에 내 안의 조용한 느낌에 귀 기울여보세요. 오늘은 차분한 통찰과 신비로운 타이밍이 당신 편에 서 줄 거예요.",
+      "love": "말 사이의 여백과 표정에서 상대의 진심을 부드럽게 읽어낼 수 있어요.",
+      "work": "조용한 환경에서 혼자 집중하는 짧은 시간이 큰 돌파구를 만들어줘요.",
+      "money": "정보를 한 번 더 살펴보면 숨겨진 좋은 조건을 발견할 수 있어요.",
+      "advice": "잠시 화면을 내려놓고 오늘의 기분을 한 단어로 떠올려보세요."
+    },
+    "en": {
+      "name": "Drifloon",
+      "energy": "The energy of starlit intuition",
+      "title": "Trust the quiet hint your heart noticed first.",
+      "message": "Before overthinking every detail, listen to your calm inner sense. Quiet insight and gentle timing are on your side today.",
+      "love": "You can read the warmth between the lines with extra clarity today.",
+      "work": "A short pocket of quiet, uninterrupted focus can unlock a big breakthrough.",
+      "money": "Reading the fine print carefully may reveal a better option.",
+      "advice": "Step away from screens for five minutes and check in with how you feel."
+    }
+  },
+  {
+    "id": "30th-074",
+    "ko": {
+      "name": "크레세리아",
+      "energy": "별빛 직감의 에너지",
+      "title": "마음이 먼저 알아챈 힌트를 믿어봐요.",
+      "message": "복잡하게 따져보기 전에 내 안의 조용한 느낌에 귀 기울여보세요. 오늘은 차분한 통찰과 신비로운 타이밍이 당신 편에 서 줄 거예요.",
+      "love": "말 사이의 여백과 표정에서 상대의 진심을 부드럽게 읽어낼 수 있어요.",
+      "work": "조용한 환경에서 혼자 집중하는 짧은 시간이 큰 돌파구를 만들어줘요.",
+      "money": "정보를 한 번 더 살펴보면 숨겨진 좋은 조건을 발견할 수 있어요.",
+      "advice": "잠시 화면을 내려놓고 오늘의 기분을 한 단어로 떠올려보세요."
+    },
+    "en": {
+      "name": "Cresselia",
+      "energy": "The energy of starlit intuition",
+      "title": "Trust the quiet hint your heart noticed first.",
+      "message": "Before overthinking every detail, listen to your calm inner sense. Quiet insight and gentle timing are on your side today.",
+      "love": "You can read the warmth between the lines with extra clarity today.",
+      "work": "A short pocket of quiet, uninterrupted focus can unlock a big breakthrough.",
+      "money": "Reading the fine print carefully may reveal a better option.",
+      "advice": "Step away from screens for five minutes and check in with how you feel."
+    }
+  },
+  {
+    "id": "30th-075",
+    "ko": {
+      "name": "샹델라",
+      "energy": "별빛 직감의 에너지",
+      "title": "마음이 먼저 알아챈 힌트를 믿어봐요.",
+      "message": "복잡하게 따져보기 전에 내 안의 조용한 느낌에 귀 기울여보세요. 오늘은 차분한 통찰과 신비로운 타이밍이 당신 편에 서 줄 거예요.",
+      "love": "말 사이의 여백과 표정에서 상대의 진심을 부드럽게 읽어낼 수 있어요.",
+      "work": "조용한 환경에서 혼자 집중하는 짧은 시간이 큰 돌파구를 만들어줘요.",
+      "money": "정보를 한 번 더 살펴보면 숨겨진 좋은 조건을 발견할 수 있어요.",
+      "advice": "잠시 화면을 내려놓고 오늘의 기분을 한 단어로 떠올려보세요."
+    },
+    "en": {
+      "name": "Chandelure",
+      "energy": "The energy of starlit intuition",
+      "title": "Trust the quiet hint your heart noticed first.",
+      "message": "Before overthinking every detail, listen to your calm inner sense. Quiet insight and gentle timing are on your side today.",
+      "love": "You can read the warmth between the lines with extra clarity today.",
+      "work": "A short pocket of quiet, uninterrupted focus can unlock a big breakthrough.",
+      "money": "Reading the fine print carefully may reveal a better option.",
+      "advice": "Step away from screens for five minutes and check in with how you feel."
+    }
+  },
+  {
+    "id": "30th-076",
+    "ko": {
+      "name": "제르네아스",
+      "energy": "별빛 직감의 에너지",
+      "title": "마음이 먼저 알아챈 힌트를 믿어봐요.",
+      "message": "복잡하게 따져보기 전에 내 안의 조용한 느낌에 귀 기울여보세요. 오늘은 차분한 통찰과 신비로운 타이밍이 당신 편에 서 줄 거예요.",
+      "love": "말 사이의 여백과 표정에서 상대의 진심을 부드럽게 읽어낼 수 있어요.",
+      "work": "조용한 환경에서 혼자 집중하는 짧은 시간이 큰 돌파구를 만들어줘요.",
+      "money": "정보를 한 번 더 살펴보면 숨겨진 좋은 조건을 발견할 수 있어요.",
+      "advice": "잠시 화면을 내려놓고 오늘의 기분을 한 단어로 떠올려보세요."
+    },
+    "en": {
+      "name": "Xerneas",
+      "energy": "The energy of starlit intuition",
+      "title": "Trust the quiet hint your heart noticed first.",
+      "message": "Before overthinking every detail, listen to your calm inner sense. Quiet insight and gentle timing are on your side today.",
+      "love": "You can read the warmth between the lines with extra clarity today.",
+      "work": "A short pocket of quiet, uninterrupted focus can unlock a big breakthrough.",
+      "money": "Reading the fine print carefully may reveal a better option.",
+      "advice": "Step away from screens for five minutes and check in with how you feel."
+    }
+  },
+  {
+    "id": "30th-077",
+    "ko": {
+      "name": "큐아링",
+      "energy": "별빛 직감의 에너지",
+      "title": "마음이 먼저 알아챈 힌트를 믿어봐요.",
+      "message": "복잡하게 따져보기 전에 내 안의 조용한 느낌에 귀 기울여보세요. 오늘은 차분한 통찰과 신비로운 타이밍이 당신 편에 서 줄 거예요.",
+      "love": "말 사이의 여백과 표정에서 상대의 진심을 부드럽게 읽어낼 수 있어요.",
+      "work": "조용한 환경에서 혼자 집중하는 짧은 시간이 큰 돌파구를 만들어줘요.",
+      "money": "정보를 한 번 더 살펴보면 숨겨진 좋은 조건을 발견할 수 있어요.",
+      "advice": "잠시 화면을 내려놓고 오늘의 기분을 한 단어로 떠올려보세요."
+    },
+    "en": {
+      "name": "Comfey",
+      "energy": "The energy of starlit intuition",
+      "title": "Trust the quiet hint your heart noticed first.",
+      "message": "Before overthinking every detail, listen to your calm inner sense. Quiet insight and gentle timing are on your side today.",
+      "love": "You can read the warmth between the lines with extra clarity today.",
+      "work": "A short pocket of quiet, uninterrupted focus can unlock a big breakthrough.",
+      "money": "Reading the fine print carefully may reveal a better option.",
+      "advice": "Step away from screens for five minutes and check in with how you feel."
+    }
+  },
+  {
+    "id": "30th-078",
+    "ko": {
+      "name": "코스모그",
+      "energy": "별빛 직감의 에너지",
+      "title": "마음이 먼저 알아챈 힌트를 믿어봐요.",
+      "message": "복잡하게 따져보기 전에 내 안의 조용한 느낌에 귀 기울여보세요. 오늘은 차분한 통찰과 신비로운 타이밍이 당신 편에 서 줄 거예요.",
+      "love": "말 사이의 여백과 표정에서 상대의 진심을 부드럽게 읽어낼 수 있어요.",
+      "work": "조용한 환경에서 혼자 집중하는 짧은 시간이 큰 돌파구를 만들어줘요.",
+      "money": "정보를 한 번 더 살펴보면 숨겨진 좋은 조건을 발견할 수 있어요.",
+      "advice": "잠시 화면을 내려놓고 오늘의 기분을 한 단어로 떠올려보세요."
+    },
+    "en": {
+      "name": "Cosmog",
+      "energy": "The energy of starlit intuition",
+      "title": "Trust the quiet hint your heart noticed first.",
+      "message": "Before overthinking every detail, listen to your calm inner sense. Quiet insight and gentle timing are on your side today.",
+      "love": "You can read the warmth between the lines with extra clarity today.",
+      "work": "A short pocket of quiet, uninterrupted focus can unlock a big breakthrough.",
+      "money": "Reading the fine print carefully may reveal a better option.",
+      "advice": "Step away from screens for five minutes and check in with how you feel."
+    }
+  },
+  {
+    "id": "30th-079",
+    "ko": {
+      "name": "코스모움",
+      "energy": "별빛 직감의 에너지",
+      "title": "마음이 먼저 알아챈 힌트를 믿어봐요.",
+      "message": "복잡하게 따져보기 전에 내 안의 조용한 느낌에 귀 기울여보세요. 오늘은 차분한 통찰과 신비로운 타이밍이 당신 편에 서 줄 거예요.",
+      "love": "말 사이의 여백과 표정에서 상대의 진심을 부드럽게 읽어낼 수 있어요.",
+      "work": "조용한 환경에서 혼자 집중하는 짧은 시간이 큰 돌파구를 만들어줘요.",
+      "money": "정보를 한 번 더 살펴보면 숨겨진 좋은 조건을 발견할 수 있어요.",
+      "advice": "잠시 화면을 내려놓고 오늘의 기분을 한 단어로 떠올려보세요."
+    },
+    "en": {
+      "name": "Cosmoem",
+      "energy": "The energy of starlit intuition",
+      "title": "Trust the quiet hint your heart noticed first.",
+      "message": "Before overthinking every detail, listen to your calm inner sense. Quiet insight and gentle timing are on your side today.",
+      "love": "You can read the warmth between the lines with extra clarity today.",
+      "work": "A short pocket of quiet, uninterrupted focus can unlock a big breakthrough.",
+      "money": "Reading the fine print carefully may reveal a better option.",
+      "advice": "Step away from screens for five minutes and check in with how you feel."
+    }
+  },
+  {
+    "id": "30th-080",
+    "ko": {
+      "name": "루나아라",
+      "energy": "별빛 직감의 에너지",
+      "title": "마음이 먼저 알아챈 힌트를 믿어봐요.",
+      "message": "복잡하게 따져보기 전에 내 안의 조용한 느낌에 귀 기울여보세요. 오늘은 차분한 통찰과 신비로운 타이밍이 당신 편에 서 줄 거예요.",
+      "love": "말 사이의 여백과 표정에서 상대의 진심을 부드럽게 읽어낼 수 있어요.",
+      "work": "조용한 환경에서 혼자 집중하는 짧은 시간이 큰 돌파구를 만들어줘요.",
+      "money": "정보를 한 번 더 살펴보면 숨겨진 좋은 조건을 발견할 수 있어요.",
+      "advice": "잠시 화면을 내려놓고 오늘의 기분을 한 단어로 떠올려보세요."
+    },
+    "en": {
+      "name": "Lunala",
+      "energy": "The energy of starlit intuition",
+      "title": "Trust the quiet hint your heart noticed first.",
+      "message": "Before overthinking every detail, listen to your calm inner sense. Quiet insight and gentle timing are on your side today.",
+      "love": "You can read the warmth between the lines with extra clarity today.",
+      "work": "A short pocket of quiet, uninterrupted focus can unlock a big breakthrough.",
+      "money": "Reading the fine print carefully may reveal a better option.",
+      "advice": "Step away from screens for five minutes and check in with how you feel."
+    }
+  },
+  {
+    "id": "30th-081",
+    "ko": {
+      "name": "모으령",
+      "energy": "별빛 직감의 에너지",
+      "title": "마음이 먼저 알아챈 힌트를 믿어봐요.",
+      "message": "복잡하게 따져보기 전에 내 안의 조용한 느낌에 귀 기울여보세요. 오늘은 차분한 통찰과 신비로운 타이밍이 당신 편에 서 줄 거예요.",
+      "love": "말 사이의 여백과 표정에서 상대의 진심을 부드럽게 읽어낼 수 있어요.",
+      "work": "조용한 환경에서 혼자 집중하는 짧은 시간이 큰 돌파구를 만들어줘요.",
+      "money": "정보를 한 번 더 살펴보면 숨겨진 좋은 조건을 발견할 수 있어요.",
+      "advice": "잠시 화면을 내려놓고 오늘의 기분을 한 단어로 떠올려보세요."
+    },
+    "en": {
+      "name": "Gimmighoul",
+      "energy": "The energy of starlit intuition",
+      "title": "Trust the quiet hint your heart noticed first.",
+      "message": "Before overthinking every detail, listen to your calm inner sense. Quiet insight and gentle timing are on your side today.",
+      "love": "You can read the warmth between the lines with extra clarity today.",
+      "work": "A short pocket of quiet, uninterrupted focus can unlock a big breakthrough.",
+      "money": "Reading the fine print carefully may reveal a better option.",
+      "advice": "Step away from screens for five minutes and check in with how you feel."
+    }
+  },
+  {
+    "id": "30th-082",
+    "ko": {
+      "name": "그란돈",
+      "energy": "단단한 돌파의 에너지",
+      "title": "작은 행동 하나가 걱정을 단숨에 덜어줘요.",
+      "message": "머릿속에서만 맴돌던 고민은 직접 한 걸음 내디딜 때 훨씬 작아 보여요. 완벽한 준비보다 지금 당장 할 수 있는 작은 시작이 오늘의 열쇠예요.",
+      "love": "오해가 있다면 미루지 말고 담백하게 먼저 이야기를 꺼내보세요.",
+      "work": "가장 미루고 싶었던 일에 10분만 착수하면 생각보다 수월하게 풀려요.",
+      "money": "목표 금액이나 계획을 숫자로 적어두면 실천력이 확 올라가요.",
+      "advice": "가볍게 스트레칭을 하고 미뤄둔 일의 첫 5분을 시작해보세요."
+    },
+    "en": {
+      "name": "Groudon",
+      "energy": "The energy of clear resolve",
+      "title": "One small action shrinks a big worry fast.",
+      "message": "Problems feel largest when they stay in your head. Taking even one concrete step today matters far more than waiting for perfect readiness.",
+      "love": "Clear up any small misunderstanding gently instead of letting it linger.",
+      "work": "Give ten focused minutes to the task you’ve been putting off—it will move faster than expected.",
+      "money": "Writing down a clear goal makes mindful spending much easier.",
+      "advice": "Do a quick stretch, then spend five minutes starting one postponed task."
+    }
+  },
+  {
+    "id": "30th-083",
+    "ko": {
+      "name": "루카리오",
+      "energy": "단단한 돌파의 에너지",
+      "title": "작은 행동 하나가 걱정을 단숨에 덜어줘요.",
+      "message": "머릿속에서만 맴돌던 고민은 직접 한 걸음 내디딜 때 훨씬 작아 보여요. 완벽한 준비보다 지금 당장 할 수 있는 작은 시작이 오늘의 열쇠예요.",
+      "love": "오해가 있다면 미루지 말고 담백하게 먼저 이야기를 꺼내보세요.",
+      "work": "가장 미루고 싶었던 일에 10분만 착수하면 생각보다 수월하게 풀려요.",
+      "money": "목표 금액이나 계획을 숫자로 적어두면 실천력이 확 올라가요.",
+      "advice": "가볍게 스트레칭을 하고 미뤄둔 일의 첫 5분을 시작해보세요."
+    },
+    "en": {
+      "name": "Lucario",
+      "energy": "The energy of clear resolve",
+      "title": "One small action shrinks a big worry fast.",
+      "message": "Problems feel largest when they stay in your head. Taking even one concrete step today matters far more than waiting for perfect readiness.",
+      "love": "Clear up any small misunderstanding gently instead of letting it linger.",
+      "work": "Give ten focused minutes to the task you’ve been putting off—it will move faster than expected.",
+      "money": "Writing down a clear goal makes mindful spending much easier.",
+      "advice": "Do a quick stretch, then spend five minutes starting one postponed task."
+    }
+  },
+  {
+    "id": "30th-084",
+    "ko": {
+      "name": "두빅굴",
+      "energy": "단단한 의지의 에너지",
+      "title": "작은 약속을 지키며 자신감을 쌓아봐요.",
+      "message": "크게 이기려 애쓰기보다 오늘 할 수 있는 한 가지에 힘을 모아보세요. 지키기 쉬운 목표를 정하고 끝까지 마무리하면, 다음 걸음도 조금 더 단단해질 수 있어요.",
+      "love": "맞고 틀림을 가리기보다 서로의 마음을 이해하는 데 집중해요.",
+      "work": "어려운 일을 작은 단계로 나누고, 첫 단계부터 해보세요.",
+      "money": "즉흥적인 선택보다 미리 정한 소비 기준을 지켜보세요.",
+      "advice": "오늘 지킬 수 있는 작은 약속 하나를 적어보세요."
+    },
+    "en": {
+      "name": "Seismitoad",
+      "energy": "The energy of resolve",
+      "title": "Build confidence by keeping one small promise.",
+      "message": "Rather than trying to win big, bring your energy to one manageable thing today. Set an achievable goal and finish it. A small promise kept can make the next step feel steadier.",
+      "love": "Focus on understanding each other rather than deciding who is right.",
+      "work": "Break a difficult task into small steps, then begin with the first.",
+      "money": "Keep to a spending guideline you set before the impulse arrives.",
+      "advice": "Write down one small promise you can keep today."
+    }
+  },
+  {
+    "id": "30th-085",
+    "ko": {
+      "name": "루가루암",
+      "energy": "단단한 의지의 에너지",
+      "title": "작은 약속을 지키며 자신감을 쌓아봐요.",
+      "message": "크게 이기려 애쓰기보다 오늘 할 수 있는 한 가지에 힘을 모아보세요. 지키기 쉬운 목표를 정하고 끝까지 마무리하면, 다음 걸음도 조금 더 단단해질 수 있어요.",
+      "love": "맞고 틀림을 가리기보다 서로의 마음을 이해하는 데 집중해요.",
+      "work": "어려운 일을 작은 단계로 나누고, 첫 단계부터 해보세요.",
+      "money": "즉흥적인 선택보다 미리 정한 소비 기준을 지켜보세요.",
+      "advice": "오늘 지킬 수 있는 작은 약속 하나를 적어보세요."
+    },
+    "en": {
+      "name": "Lycanroc",
+      "energy": "The energy of resolve",
+      "title": "Build confidence by keeping one small promise.",
+      "message": "Rather than trying to win big, bring your energy to one manageable thing today. Set an achievable goal and finish it. A small promise kept can make the next step feel steadier.",
+      "love": "Focus on understanding each other rather than deciding who is right.",
+      "work": "Break a difficult task into small steps, then begin with the first.",
+      "money": "Keep to a spending guideline you set before the impulse arrives.",
+      "advice": "Write down one small promise you can keep today."
+    }
+  },
+  {
+    "id": "30th-086",
+    "ko": {
+      "name": "코라이돈",
+      "energy": "단단한 돌파의 에너지",
+      "title": "작은 행동 하나가 걱정을 단숨에 덜어줘요.",
+      "message": "머릿속에서만 맴돌던 고민은 직접 한 걸음 내디딜 때 훨씬 작아 보여요. 완벽한 준비보다 지금 당장 할 수 있는 작은 시작이 오늘의 열쇠예요.",
+      "love": "오해가 있다면 미루지 말고 담백하게 먼저 이야기를 꺼내보세요.",
+      "work": "가장 미루고 싶었던 일에 10분만 착수하면 생각보다 수월하게 풀려요.",
+      "money": "목표 금액이나 계획을 숫자로 적어두면 실천력이 확 올라가요.",
+      "advice": "가볍게 스트레칭을 하고 미뤄둔 일의 첫 5분을 시작해보세요."
+    },
+    "en": {
+      "name": "Koraidon",
+      "energy": "The energy of clear resolve",
+      "title": "One small action shrinks a big worry fast.",
+      "message": "Problems feel largest when they stay in your head. Taking even one concrete step today matters far more than waiting for perfect readiness.",
+      "love": "Clear up any small misunderstanding gently instead of letting it linger.",
+      "work": "Give ten focused minutes to the task you’ve been putting off—it will move faster than expected.",
+      "money": "Writing down a clear goal makes mindful spending much easier.",
+      "advice": "Do a quick stretch, then spend five minutes starting one postponed task."
+    }
+  },
+  {
+    "id": "30th-087",
+    "ko": {
+      "name": "니드런♀",
+      "energy": "고요한 직감의 에너지",
+      "title": "조용히 들여다보면, 답이 더 선명해져요.",
+      "message": "오늘은 빠른 대답보다 잠깐의 여유가 잘 어울려요. 주변의 소리를 조금 줄이고 내 마음이 편안해지는 선택을 살펴보세요. 서두르지 않아도 괜찮아요.",
+      "love": "말뿐 아니라 상대가 보여주는 작은 배려에도 주목해보세요.",
+      "work": "결론을 내리기 전에 놓친 정보가 없는지 차분히 확인해요.",
+      "money": "급한 제안일수록 조건을 읽어보세요. 모르는 부분은 질문해요.",
+      "advice": "알림을 끄고 10분간 조용히 생각을 정리해보세요."
+    },
+    "en": {
+      "name": "Nidoran♀",
+      "energy": "The energy of quiet intuition",
+      "title": "A quiet moment can make the answer clearer.",
+      "message": "A pause may serve you better than a quick reply today. Turn down the noise and notice which choice feels calm and grounded. There’s no need to rush.",
+      "love": "Notice the little acts of care, not just the words.",
+      "work": "Check for missing information before drawing a conclusion.",
+      "money": "Read the terms of urgent offers. Ask about anything you don’t understand.",
+      "advice": "Turn off notifications and spend ten quiet minutes sorting your thoughts."
+    }
+  },
+  {
+    "id": "30th-088",
+    "ko": {
+      "name": "니드리나",
+      "energy": "고요한 직감의 에너지",
+      "title": "조용히 들여다보면, 답이 더 선명해져요.",
+      "message": "오늘은 빠른 대답보다 잠깐의 여유가 잘 어울려요. 주변의 소리를 조금 줄이고 내 마음이 편안해지는 선택을 살펴보세요. 서두르지 않아도 괜찮아요.",
+      "love": "말뿐 아니라 상대가 보여주는 작은 배려에도 주목해보세요.",
+      "work": "결론을 내리기 전에 놓친 정보가 없는지 차분히 확인해요.",
+      "money": "급한 제안일수록 조건을 읽어보세요. 모르는 부분은 질문해요.",
+      "advice": "알림을 끄고 10분간 조용히 생각을 정리해보세요."
+    },
+    "en": {
+      "name": "Nidorina",
+      "energy": "The energy of quiet intuition",
+      "title": "A quiet moment can make the answer clearer.",
+      "message": "A pause may serve you better than a quick reply today. Turn down the noise and notice which choice feels calm and grounded. There’s no need to rush.",
+      "love": "Notice the little acts of care, not just the words.",
+      "work": "Check for missing information before drawing a conclusion.",
+      "money": "Read the terms of urgent offers. Ask about anything you don’t understand.",
+      "advice": "Turn off notifications and spend ten quiet minutes sorting your thoughts."
+    }
+  },
+  {
+    "id": "30th-089",
+    "ko": {
+      "name": "알로라 나옹",
+      "energy": "열린 가능성의 에너지",
+      "title": "지금의 당신에게 맞는 길을 골라도 괜찮아요.",
+      "message": "선택지가 많다고 오늘 모든 답을 정할 필요는 없어요. 나옹처럼 여러 가능성을 열어두고 지금 마음이 끌리는 한 가지를 살펴보세요. 나중에 방향을 바꿔도 괜찮아요.",
+      "love": "다른 사람의 기준보다 편안한 관계의 방식을 찾아보세요.",
+      "work": "선택지의 장단점을 적고, 작은 시험부터 해보세요.",
+      "money": "비교는 도움이 되지만 모든 조건을 완벽히 맞추려 애쓰지 마요.",
+      "advice": "두 가지 선택지의 좋은 점을 하나씩 적어보세요."
+    },
+    "en": {
+      "name": "Alolan Meowth",
+      "energy": "The energy of possibility",
+      "title": "Choose a path that fits who you are now.",
+      "message": "Having many options doesn’t mean you need every answer today. Like Meowth, stay open and explore one possibility that interests you. It’s okay to change direction later.",
+      "love": "Find a comfortable way to connect instead of following someone else’s rules.",
+      "work": "List the pros and cons, then start with a small test.",
+      "money": "Comparison helps, but you don’t need to optimize every tiny detail.",
+      "advice": "Write down one good thing about each of two options."
+    }
+  },
+  {
+    "id": "30th-090",
+    "ko": {
+      "name": "팬텀 ex",
+      "energy": "가벼운 유머의 에너지",
+      "title": "진지했던 하루에 웃음을 조금 더해보세요.",
+      "message": "오늘은 작은 실수를 오래 붙잡지 않아도 괜찮아요. 재미있는 시선으로 상황을 다시 보면 긴장이 조금 풀릴 수 있어요. 다만 농담도 서로 편안한 선 안에서 즐겨요.",
+      "love": "함께 웃을 수 있는 가벼운 이야기를 나눠보세요.",
+      "work": "막힌 일이 있다면 방식이나 환경을 잠깐 바꿔보세요.",
+      "money": "재미를 위한 소비에는 먼저 작은 한도를 정해요.",
+      "advice": "좋아하는 짧은 영상이나 재미있는 이야기를 즐겨보세요."
+    },
+    "en": {
+      "name": "Gengar ex",
+      "energy": "The energy of playfulness",
+      "title": "Add a little laughter to a serious day.",
+      "message": "You don’t have to hold on to a small mistake all day. A playful perspective might ease the tension. Keep the jokes kind and comfortable for everyone.",
+      "love": "Share something light that you can both smile about.",
+      "work": "If you feel stuck, briefly change your method or surroundings.",
+      "money": "Set a small limit for spending purely for fun.",
+      "advice": "Enjoy a favorite short video or a funny story."
+    }
+  },
+  {
+    "id": "30th-091",
+    "ko": {
+      "name": "블래키",
+      "energy": "고요한 직감의 에너지",
+      "title": "조용히 들여다보면, 답이 더 선명해져요.",
+      "message": "오늘은 빠른 대답보다 잠깐의 여유가 잘 어울려요. 주변의 소리를 조금 줄이고 내 마음이 편안해지는 선택을 살펴보세요. 서두르지 않아도 괜찮아요.",
+      "love": "말뿐 아니라 상대가 보여주는 작은 배려에도 주목해보세요.",
+      "work": "결론을 내리기 전에 놓친 정보가 없는지 차분히 확인해요.",
+      "money": "급한 제안일수록 조건을 읽어보세요. 모르는 부분은 질문해요.",
+      "advice": "알림을 끄고 10분간 조용히 생각을 정리해보세요."
+    },
+    "en": {
+      "name": "Umbreon",
+      "energy": "The energy of quiet intuition",
+      "title": "A quiet moment can make the answer clearer.",
+      "message": "A pause may serve you better than a quick reply today. Turn down the noise and notice which choice feels calm and grounded. There’s no need to rush.",
+      "love": "Notice the little acts of care, not just the words.",
+      "work": "Check for missing information before drawing a conclusion.",
+      "money": "Read the terms of urgent offers. Ask about anything you don’t understand.",
+      "advice": "Turn off notifications and spend ten quiet minutes sorting your thoughts."
+    }
+  },
+  {
+    "id": "30th-092",
+    "ko": {
+      "name": "블래키 ex",
+      "energy": "고요한 직감의 에너지",
+      "title": "조용히 들여다보면, 답이 더 선명해져요.",
+      "message": "오늘은 빠른 대답보다 잠깐의 여유가 잘 어울려요. 주변의 소리를 조금 줄이고 내 마음이 편안해지는 선택을 살펴보세요. 서두르지 않아도 괜찮아요.",
+      "love": "말뿐 아니라 상대가 보여주는 작은 배려에도 주목해보세요.",
+      "work": "결론을 내리기 전에 놓친 정보가 없는지 차분히 확인해요.",
+      "money": "급한 제안일수록 조건을 읽어보세요. 모르는 부분은 질문해요.",
+      "advice": "알림을 끄고 10분간 조용히 생각을 정리해보세요."
+    },
+    "en": {
+      "name": "Umbreon ex",
+      "energy": "The energy of quiet intuition",
+      "title": "A quiet moment can make the answer clearer.",
+      "message": "A pause may serve you better than a quick reply today. Turn down the noise and notice which choice feels calm and grounded. There’s no need to rush.",
+      "love": "Notice the little acts of care, not just the words.",
+      "work": "Check for missing information before drawing a conclusion.",
+      "money": "Read the terms of urgent offers. Ask about anything you don’t understand.",
+      "advice": "Turn off notifications and spend ten quiet minutes sorting your thoughts."
+    }
+  },
+  {
+    "id": "30th-093",
+    "ko": {
+      "name": "니로우",
+      "energy": "고요한 매력의 에너지",
+      "title": "나만의 리듬을 지킬 때 가장 빛나요.",
+      "message": "모두와 같은 방식으로 움직이지 않아도 괜찮아요. 오늘은 남들의 시선에서 한 걸음 벗어나 내가 진짜 원하는 방향을 차분히 골라보세요.",
+      "love": "억지로 맞추기보다 솔직한 나다움을 보여줄 때 관계가 더 편안해져요.",
+      "work": "남들이 놓치기 쉬운 디테일을 짚어내는 예리함이 빛나는 날이에요.",
+      "money": "유행에 휩쓸리는 소비보다 정말 내 취향인 것만 골라보세요.",
+      "advice": "오늘 하루만큼은 남의 기준보다 내 마음이 편한 선택을 해보세요."
+    },
+    "en": {
+      "name": "Murkrow",
+      "energy": "The energy of quiet poise",
+      "title": "You shine brightest when you keep your own rhythm.",
+      "message": "You don’t need to move like everyone else. Step back from outside noise today and choose the direction that genuinely fits you.",
+      "love": "Being comfortably yourself makes every connection feel lighter.",
+      "work": "Your eye for details others overlook is a quiet advantage today.",
+      "money": "Skip passing trends and choose only what truly suits your taste.",
+      "advice": "Make at least one choice today purely for your own peace of mind."
+    }
+  },
+  {
+    "id": "30th-094",
+    "ko": {
+      "name": "곤율랭",
+      "energy": "고요한 매력의 에너지",
+      "title": "나만의 리듬을 지킬 때 가장 빛나요.",
+      "message": "모두와 같은 방식으로 움직이지 않아도 괜찮아요. 오늘은 남들의 시선에서 한 걸음 벗어나 내가 진짜 원하는 방향을 차분히 골라보세요.",
+      "love": "억지로 맞추기보다 솔직한 나다움을 보여줄 때 관계가 더 편안해져요.",
+      "work": "남들이 놓치기 쉬운 디테일을 짚어내는 예리함이 빛나는 날이에요.",
+      "money": "유행에 휩쓸리는 소비보다 정말 내 취향인 것만 골라보세요.",
+      "advice": "오늘 하루만큼은 남의 기준보다 내 마음이 편한 선택을 해보세요."
+    },
+    "en": {
+      "name": "Scraggy",
+      "energy": "The energy of quiet poise",
+      "title": "You shine brightest when you keep your own rhythm.",
+      "message": "You don’t need to move like everyone else. Step back from outside noise today and choose the direction that genuinely fits you.",
+      "love": "Being comfortably yourself makes every connection feel lighter.",
+      "work": "Your eye for details others overlook is a quiet advantage today.",
+      "money": "Skip passing trends and choose only what truly suits your taste.",
+      "advice": "Make at least one choice today purely for your own peace of mind."
+    }
+  },
+  {
+    "id": "30th-095",
+    "ko": {
+      "name": "조로아",
+      "energy": "가벼운 유머의 에너지",
+      "title": "진지했던 하루에 웃음을 조금 더해보세요.",
+      "message": "오늘은 작은 실수를 오래 붙잡지 않아도 괜찮아요. 재미있는 시선으로 상황을 다시 보면 긴장이 조금 풀릴 수 있어요. 다만 농담도 서로 편안한 선 안에서 즐겨요.",
+      "love": "함께 웃을 수 있는 가벼운 이야기를 나눠보세요.",
+      "work": "막힌 일이 있다면 방식이나 환경을 잠깐 바꿔보세요.",
+      "money": "재미를 위한 소비에는 먼저 작은 한도를 정해요.",
+      "advice": "좋아하는 짧은 영상이나 재미있는 이야기를 즐겨보세요."
+    },
+    "en": {
+      "name": "Zorua",
+      "energy": "The energy of playfulness",
+      "title": "Add a little laughter to a serious day.",
+      "message": "You don’t have to hold on to a small mistake all day. A playful perspective might ease the tension. Keep the jokes kind and comfortable for everyone.",
+      "love": "Share something light that you can both smile about.",
+      "work": "If you feel stuck, briefly change your method or surroundings.",
+      "money": "Set a small limit for spending purely for fun.",
+      "advice": "Enjoy a favorite short video or a funny story."
+    }
+  },
+  {
+    "id": "30th-096",
+    "ko": {
+      "name": "조로아크",
+      "energy": "고요한 직감의 에너지",
+      "title": "조용히 들여다보면, 답이 더 선명해져요.",
+      "message": "오늘은 빠른 대답보다 잠깐의 여유가 잘 어울려요. 주변의 소리를 조금 줄이고 내 마음이 편안해지는 선택을 살펴보세요. 서두르지 않아도 괜찮아요.",
+      "love": "말뿐 아니라 상대가 보여주는 작은 배려에도 주목해보세요.",
+      "work": "결론을 내리기 전에 놓친 정보가 없는지 차분히 확인해요.",
+      "money": "급한 제안일수록 조건을 읽어보세요. 모르는 부분은 질문해요.",
+      "advice": "알림을 끄고 10분간 조용히 생각을 정리해보세요."
+    },
+    "en": {
+      "name": "Zoroark",
+      "energy": "The energy of quiet intuition",
+      "title": "A quiet moment can make the answer clearer.",
+      "message": "A pause may serve you better than a quick reply today. Turn down the noise and notice which choice feels calm and grounded. There’s no need to rush.",
+      "love": "Notice the little acts of care, not just the words.",
+      "work": "Check for missing information before drawing a conclusion.",
+      "money": "Read the terms of urgent offers. Ask about anything you don’t understand.",
+      "advice": "Turn off notifications and spend ten quiet minutes sorting your thoughts."
+    }
+  },
+  {
+    "id": "30th-097",
+    "ko": {
+      "name": "모노두",
+      "energy": "따뜻한 도움의 에너지",
+      "title": "다정함은 돌아올 곳을 알고 있어요.",
+      "message": "누군가에게 작은 도움을 건네기 좋은 날이에요. 다만 자신의 여유까지 모두 내어주지는 마세요. 할 수 있는 만큼의 다정함이 오늘을 더 부드럽게 만들어줘요.",
+      "love": "상대에게 필요한 것이 무엇인지 직접 물어보세요.",
+      "work": "도움을 주고받을 때 업무 범위를 분명히 나누면 좋아요.",
+      "money": "함께 쓰는 비용은 미리 이야기하고 명확하게 정리해요.",
+      "advice": "무리하지 않는 선에서 작은 친절을 하나 실천해보세요."
+    },
+    "en": {
+      "name": "Deino",
+      "energy": "The energy of kindness",
+      "title": "Kindness has a way of finding its way home.",
+      "message": "Today is a lovely day to offer a little help. Just don’t give away all your energy. Kindness within your limits can make the day feel gentler.",
+      "love": "Ask what the other person actually needs instead of guessing.",
+      "work": "Be clear about responsibilities when giving or receiving help.",
+      "money": "Discuss shared expenses ahead of time and keep them clear.",
+      "advice": "Offer one small act of kindness that fits your energy."
+    }
+  },
+  {
+    "id": "30th-098",
+    "ko": {
+      "name": "디헤드",
+      "energy": "넓은 시야의 에너지",
+      "title": "한 걸음 물러서면 새로운 길이 보여요.",
+      "message": "눈앞의 작은 문제에 하루를 모두 내주지 마세요. 조금 더 넓게 바라보면 꼭 붙잡지 않아도 되는 일이 보일 수 있어요. 큰 방향을 다시 잡아보는 날이에요.",
+      "love": "사소한 말 한마디보다 관계 전체의 따뜻함을 떠올려보세요.",
+      "work": "오늘의 일이 장기 목표와 어떻게 이어지는지 확인해요.",
+      "money": "당장의 할인보다 오래 쓸 수 있는 가치를 생각해보세요.",
+      "advice": "밖에 나가 하늘을 보며 잠깐 숨을 돌려보세요."
+    },
+    "en": {
+      "name": "Zweilous",
+      "energy": "The energy of perspective",
+      "title": "Step back, and another path may appear.",
+      "message": "Don’t give your entire day to one small problem. A wider view may reveal what you can let go of. Today is a good time to reconnect with your bigger direction.",
+      "love": "Think about the warmth of the whole relationship, not one passing comment.",
+      "work": "Check how today’s tasks connect with your longer-term goals.",
+      "money": "Consider lasting usefulness rather than just a tempting discount.",
+      "advice": "Step outside, look at the sky, and take a quiet breath."
+    }
+  },
+  {
+    "id": "30th-099",
+    "ko": {
+      "name": "삼삼드래",
+      "energy": "따뜻한 도움의 에너지",
+      "title": "다정함은 돌아올 곳을 알고 있어요.",
+      "message": "누군가에게 작은 도움을 건네기 좋은 날이에요. 다만 자신의 여유까지 모두 내어주지는 마세요. 할 수 있는 만큼의 다정함이 오늘을 더 부드럽게 만들어줘요.",
+      "love": "상대에게 필요한 것이 무엇인지 직접 물어보세요.",
+      "work": "도움을 주고받을 때 업무 범위를 분명히 나누면 좋아요.",
+      "money": "함께 쓰는 비용은 미리 이야기하고 명확하게 정리해요.",
+      "advice": "무리하지 않는 선에서 작은 친절을 하나 실천해보세요."
+    },
+    "en": {
+      "name": "Hydreigon",
+      "energy": "The energy of kindness",
+      "title": "Kindness has a way of finding its way home.",
+      "message": "Today is a lovely day to offer a little help. Just don’t give away all your energy. Kindness within your limits can make the day feel gentler.",
+      "love": "Ask what the other person actually needs instead of guessing.",
+      "work": "Be clear about responsibilities when giving or receiving help.",
+      "money": "Discuss shared expenses ahead of time and keep them clear.",
+      "advice": "Offer one small act of kindness that fits your energy."
+    }
+  },
+  {
+    "id": "30th-100",
+    "ko": {
+      "name": "이벨타르",
+      "energy": "고요한 매력의 에너지",
+      "title": "나만의 리듬을 지킬 때 가장 빛나요.",
+      "message": "모두와 같은 방식으로 움직이지 않아도 괜찮아요. 오늘은 남들의 시선에서 한 걸음 벗어나 내가 진짜 원하는 방향을 차분히 골라보세요.",
+      "love": "억지로 맞추기보다 솔직한 나다움을 보여줄 때 관계가 더 편안해져요.",
+      "work": "남들이 놓치기 쉬운 디테일을 짚어내는 예리함이 빛나는 날이에요.",
+      "money": "유행에 휩쓸리는 소비보다 정말 내 취향인 것만 골라보세요.",
+      "advice": "오늘 하루만큼은 남의 기준보다 내 마음이 편한 선택을 해보세요."
+    },
+    "en": {
+      "name": "Yveltal",
+      "energy": "The energy of quiet poise",
+      "title": "You shine brightest when you keep your own rhythm.",
+      "message": "You don’t need to move like everyone else. Step back from outside noise today and choose the direction that genuinely fits you.",
+      "love": "Being comfortably yourself makes every connection feel lighter.",
+      "work": "Your eye for details others overlook is a quiet advantage today.",
+      "money": "Skip passing trends and choose only what truly suits your taste.",
+      "advice": "Make at least one choice today purely for your own peace of mind."
+    }
+  },
+  {
+    "id": "30th-101",
+    "ko": {
+      "name": "가라르 나옹",
+      "energy": "정교한 완성의 에너지",
+      "title": "작은 마무리가 오늘의 품격을 높여줘요.",
+      "message": "새로운 일을 벌이기보다 지금 손에 쥔 일을 깔끔하게 다듬기 좋은 날이에요. 세심한 한 번의 확인이 큰 차이를 만들어줘요.",
+      "love": "상대가 지나가듯 한 말을 기억해 주면 따뜻한 감동이 전해져요.",
+      "work": "제출하거나 공유하기 전에 마지막 5분만 들여다보세요. 완성도가 눈에 띄게 올라가요.",
+      "money": "오래 쓸 물건이라면 당장의 가격보다 품질과 내구성을 먼저 살펴봐요.",
+      "advice": "미완성으로 남겨둔 작은 일 하나를 오늘 깔끔히 마무리해보세요."
+    },
+    "en": {
+      "name": "Galarian Meowth",
+      "energy": "The energy of fine craft",
+      "title": "A thoughtful finish elevates everything you do today.",
+      "message": "Rather than juggling something brand new, polish what is already in your hands. One careful final check can make all the difference.",
+      "love": "Remembering a small detail someone mentioned earlier means more than you think.",
+      "work": "Give yourself five quiet minutes to review before sharing your work.",
+      "money": "For items you use daily, favor lasting quality over a quick bargain.",
+      "advice": "Wrap up one small unfinished task cleanly today."
+    }
+  },
+  {
+    "id": "30th-102",
+    "ko": {
+      "name": "지라치 ex",
+      "energy": "단단한 중심의 에너지",
+      "title": "흔들리지 않는 기준 하나가 하루를 지켜줘요.",
+      "message": "주변이 분주할수록 나만의 원칙을 차분히 세워보세요. 단단한 마음은 서두르지 않아도 결국 원하는 곳에 닿게 해줘요.",
+      "love": "과장된 말보다 변함없는 태도가 깊은 신뢰를 쌓아줘요.",
+      "work": "핵심 조건을 먼저 정리해 두면 어떤 변수에도 침착하게 대응할 수 있어요.",
+      "money": "단단한 저축 습관이나 고정 지출 점검이 든든한 여유로 돌아와요.",
+      "advice": "오늘 꼭 지키고 싶은 나만의 작은 원칙 하나를 적어보세요."
+    },
+    "en": {
+      "name": "Jirachi ex",
+      "energy": "The energy of quiet resilience",
+      "title": "One steady principle can anchor your whole day.",
+      "message": "When everything around you feels rushed, lean on your own clear standard. A calm, steady pace still reaches every goal that matters.",
+      "love": "Consistent care builds deeper trust than grand gestures.",
+      "work": "Clarifying the essentials first helps you handle any surprise smoothly.",
+      "money": "Checking recurring costs or setting aside a small amount brings peace of mind.",
+      "advice": "Write down one small standard you want to keep today."
+    }
+  },
+  {
+    "id": "30th-103",
+    "ko": {
+      "name": "디아루가",
+      "energy": "정교한 완성의 에너지",
+      "title": "작은 마무리가 오늘의 품격을 높여줘요.",
+      "message": "새로운 일을 벌이기보다 지금 손에 쥔 일을 깔끔하게 다듬기 좋은 날이에요. 세심한 한 번의 확인이 큰 차이를 만들어줘요.",
+      "love": "상대가 지나가듯 한 말을 기억해 주면 따뜻한 감동이 전해져요.",
+      "work": "제출하거나 공유하기 전에 마지막 5분만 들여다보세요. 완성도가 눈에 띄게 올라가요.",
+      "money": "오래 쓸 물건이라면 당장의 가격보다 품질과 내구성을 먼저 살펴봐요.",
+      "advice": "미완성으로 남겨둔 작은 일 하나를 오늘 깔끔히 마무리해보세요."
+    },
+    "en": {
+      "name": "Dialga",
+      "energy": "The energy of fine craft",
+      "title": "A thoughtful finish elevates everything you do today.",
+      "message": "Rather than juggling something brand new, polish what is already in your hands. One careful final check can make all the difference.",
+      "love": "Remembering a small detail someone mentioned earlier means more than you think.",
+      "work": "Give yourself five quiet minutes to review before sharing your work.",
+      "money": "For items you use daily, favor lasting quality over a quick bargain.",
+      "advice": "Wrap up one small unfinished task cleanly today."
+    }
+  },
+  {
+    "id": "30th-104",
+    "ko": {
+      "name": "너트령",
+      "energy": "단단한 중심의 에너지",
+      "title": "흔들리지 않는 기준 하나가 하루를 지켜줘요.",
+      "message": "주변이 분주할수록 나만의 원칙을 차분히 세워보세요. 단단한 마음은 서두르지 않아도 결국 원하는 곳에 닿게 해줘요.",
+      "love": "과장된 말보다 변함없는 태도가 깊은 신뢰를 쌓아줘요.",
+      "work": "핵심 조건을 먼저 정리해 두면 어떤 변수에도 침착하게 대응할 수 있어요.",
+      "money": "단단한 저축 습관이나 고정 지출 점검이 든든한 여유로 돌아와요.",
+      "advice": "오늘 꼭 지키고 싶은 나만의 작은 원칙 하나를 적어보세요."
+    },
+    "en": {
+      "name": "Ferrothorn",
+      "energy": "The energy of quiet resilience",
+      "title": "One steady principle can anchor your whole day.",
+      "message": "When everything around you feels rushed, lean on your own clear standard. A calm, steady pace still reaches every goal that matters.",
+      "love": "Consistent care builds deeper trust than grand gestures.",
+      "work": "Clarifying the essentials first helps you handle any surprise smoothly.",
+      "money": "Checking recurring costs or setting aside a small amount brings peace of mind.",
+      "advice": "Write down one small standard you want to keep today."
+    }
+  },
+  {
+    "id": "30th-105",
+    "ko": {
+      "name": "솔가레오",
+      "energy": "정교한 완성의 에너지",
+      "title": "작은 마무리가 오늘의 품격을 높여줘요.",
+      "message": "새로운 일을 벌이기보다 지금 손에 쥔 일을 깔끔하게 다듬기 좋은 날이에요. 세심한 한 번의 확인이 큰 차이를 만들어줘요.",
+      "love": "상대가 지나가듯 한 말을 기억해 주면 따뜻한 감동이 전해져요.",
+      "work": "제출하거나 공유하기 전에 마지막 5분만 들여다보세요. 완성도가 눈에 띄게 올라가요.",
+      "money": "오래 쓸 물건이라면 당장의 가격보다 품질과 내구성을 먼저 살펴봐요.",
+      "advice": "미완성으로 남겨둔 작은 일 하나를 오늘 깔끔히 마무리해보세요."
+    },
+    "en": {
+      "name": "Solgaleo",
+      "energy": "The energy of fine craft",
+      "title": "A thoughtful finish elevates everything you do today.",
+      "message": "Rather than juggling something brand new, polish what is already in your hands. One careful final check can make all the difference.",
+      "love": "Remembering a small detail someone mentioned earlier means more than you think.",
+      "work": "Give yourself five quiet minutes to review before sharing your work.",
+      "money": "For items you use daily, favor lasting quality over a quick bargain.",
+      "advice": "Wrap up one small unfinished task cleanly today."
+    }
+  },
+  {
+    "id": "30th-106",
+    "ko": {
+      "name": "자시안",
+      "energy": "단단한 중심의 에너지",
+      "title": "흔들리지 않는 기준 하나가 하루를 지켜줘요.",
+      "message": "주변이 분주할수록 나만의 원칙을 차분히 세워보세요. 단단한 마음은 서두르지 않아도 결국 원하는 곳에 닿게 해줘요.",
+      "love": "과장된 말보다 변함없는 태도가 깊은 신뢰를 쌓아줘요.",
+      "work": "핵심 조건을 먼저 정리해 두면 어떤 변수에도 침착하게 대응할 수 있어요.",
+      "money": "단단한 저축 습관이나 고정 지출 점검이 든든한 여유로 돌아와요.",
+      "advice": "오늘 꼭 지키고 싶은 나만의 작은 원칙 하나를 적어보세요."
+    },
+    "en": {
+      "name": "Zacian",
+      "energy": "The energy of quiet resilience",
+      "title": "One steady principle can anchor your whole day.",
+      "message": "When everything around you feels rushed, lean on your own clear standard. A calm, steady pace still reaches every goal that matters.",
+      "love": "Consistent care builds deeper trust than grand gestures.",
+      "work": "Clarifying the essentials first helps you handle any surprise smoothly.",
+      "money": "Checking recurring costs or setting aside a small amount brings peace of mind.",
+      "advice": "Write down one small standard you want to keep today."
+    }
+  },
+  {
+    "id": "30th-107",
+    "ko": {
+      "name": "자마젠타",
+      "energy": "정교한 완성의 에너지",
+      "title": "작은 마무리가 오늘의 품격을 높여줘요.",
+      "message": "새로운 일을 벌이기보다 지금 손에 쥔 일을 깔끔하게 다듬기 좋은 날이에요. 세심한 한 번의 확인이 큰 차이를 만들어줘요.",
+      "love": "상대가 지나가듯 한 말을 기억해 주면 따뜻한 감동이 전해져요.",
+      "work": "제출하거나 공유하기 전에 마지막 5분만 들여다보세요. 완성도가 눈에 띄게 올라가요.",
+      "money": "오래 쓸 물건이라면 당장의 가격보다 품질과 내구성을 먼저 살펴봐요.",
+      "advice": "미완성으로 남겨둔 작은 일 하나를 오늘 깔끔히 마무리해보세요."
+    },
+    "en": {
+      "name": "Zamazenta",
+      "energy": "The energy of fine craft",
+      "title": "A thoughtful finish elevates everything you do today.",
+      "message": "Rather than juggling something brand new, polish what is already in your hands. One careful final check can make all the difference.",
+      "love": "Remembering a small detail someone mentioned earlier means more than you think.",
+      "work": "Give yourself five quiet minutes to review before sharing your work.",
+      "money": "For items you use daily, favor lasting quality over a quick bargain.",
+      "advice": "Wrap up one small unfinished task cleanly today."
+    }
+  },
+  {
+    "id": "30th-108",
+    "ko": {
+      "name": "타부자고",
+      "energy": "단단한 중심의 에너지",
+      "title": "흔들리지 않는 기준 하나가 하루를 지켜줘요.",
+      "message": "주변이 분주할수록 나만의 원칙을 차분히 세워보세요. 단단한 마음은 서두르지 않아도 결국 원하는 곳에 닿게 해줘요.",
+      "love": "과장된 말보다 변함없는 태도가 깊은 신뢰를 쌓아줘요.",
+      "work": "핵심 조건을 먼저 정리해 두면 어떤 변수에도 침착하게 대응할 수 있어요.",
+      "money": "단단한 저축 습관이나 고정 지출 점검이 든든한 여유로 돌아와요.",
+      "advice": "오늘 꼭 지키고 싶은 나만의 작은 원칙 하나를 적어보세요."
+    },
+    "en": {
+      "name": "Gholdengo",
+      "energy": "The energy of quiet resilience",
+      "title": "One steady principle can anchor your whole day.",
+      "message": "When everything around you feels rushed, lean on your own clear standard. A calm, steady pace still reaches every goal that matters.",
+      "love": "Consistent care builds deeper trust than grand gestures.",
+      "work": "Clarifying the essentials first helps you handle any surprise smoothly.",
+      "money": "Checking recurring costs or setting aside a small amount brings peace of mind.",
+      "advice": "Write down one small standard you want to keep today."
+    }
+  },
+  {
+    "id": "30th-109",
+    "ko": {
+      "name": "보만다 ex",
+      "energy": "넓은 시야의 에너지",
+      "title": "한 걸음 물러서면 새로운 길이 보여요.",
+      "message": "눈앞의 작은 문제에 하루를 모두 내주지 마세요. 조금 더 넓게 바라보면 꼭 붙잡지 않아도 되는 일이 보일 수 있어요. 큰 방향을 다시 잡아보는 날이에요.",
+      "love": "사소한 말 한마디보다 관계 전체의 따뜻함을 떠올려보세요.",
+      "work": "오늘의 일이 장기 목표와 어떻게 이어지는지 확인해요.",
+      "money": "당장의 할인보다 오래 쓸 수 있는 가치를 생각해보세요.",
+      "advice": "밖에 나가 하늘을 보며 잠깐 숨을 돌려보세요."
+    },
+    "en": {
+      "name": "Salamence ex",
+      "energy": "The energy of perspective",
+      "title": "Step back, and another path may appear.",
+      "message": "Don’t give your entire day to one small problem. A wider view may reveal what you can let go of. Today is a good time to reconnect with your bigger direction.",
+      "love": "Think about the warmth of the whole relationship, not one passing comment.",
+      "work": "Check how today’s tasks connect with your longer-term goals.",
+      "money": "Consider lasting usefulness rather than just a tempting discount.",
+      "advice": "Step outside, look at the sky, and take a quiet breath."
+    }
+  },
+  {
+    "id": "30th-110",
+    "ko": {
+      "name": "짜랑꼬",
+      "energy": "장대한 도약의 에너지",
+      "title": "조금 더 넓게 바라보면 멋진 길이 열려요.",
+      "message": "오늘의 작은 변수는 더 큰 그림으로 가는 자연스러운 과정이에요. 당장의 사소한 일에 흔들리지 말고 당신이 바라는 미래의 방향을 떠올려보세요.",
+      "love": "작은 서운함보다 그동안 함께 쌓아온 좋은 기억을 먼저 떠올려봐요.",
+      "work": "눈앞의 작업이 앞으로 어떤 경험으로 이어질지 그려보면 의욕이 살아나요.",
+      "money": "단기적인 이익보다 장기적으로 나를 성장시키는 곳에 마음을 써보세요.",
+      "advice": "이번 달 안에 이루고 싶은 기분 좋은 목표 하나를 떠올려보세요."
+    },
+    "en": {
+      "name": "Jangmo-o",
+      "energy": "The energy of wide horizons",
+      "title": "Lift your gaze—a bigger path is opening ahead.",
+      "message": "Today’s small detours are just stepping stones in a much larger story. Keep your eyes on where you want to grow rather than minor bumps.",
+      "love": "Focus on the warmth you’ve built together rather than a passing hiccup.",
+      "work": "Connect today’s effort to your longer-term goals to renew your drive.",
+      "money": "Invest your resources in things that grow in value over time.",
+      "advice": "Picture one joyful milestone you’d love to reach this month."
+    }
+  },
+  {
+    "id": "30th-111",
+    "ko": {
+      "name": "짜랑고우",
+      "energy": "장대한 도약의 에너지",
+      "title": "조금 더 넓게 바라보면 멋진 길이 열려요.",
+      "message": "오늘의 작은 변수는 더 큰 그림으로 가는 자연스러운 과정이에요. 당장의 사소한 일에 흔들리지 말고 당신이 바라는 미래의 방향을 떠올려보세요.",
+      "love": "작은 서운함보다 그동안 함께 쌓아온 좋은 기억을 먼저 떠올려봐요.",
+      "work": "눈앞의 작업이 앞으로 어떤 경험으로 이어질지 그려보면 의욕이 살아나요.",
+      "money": "단기적인 이익보다 장기적으로 나를 성장시키는 곳에 마음을 써보세요.",
+      "advice": "이번 달 안에 이루고 싶은 기분 좋은 목표 하나를 떠올려보세요."
+    },
+    "en": {
+      "name": "Hakamo-o",
+      "energy": "The energy of wide horizons",
+      "title": "Lift your gaze—a bigger path is opening ahead.",
+      "message": "Today’s small detours are just stepping stones in a much larger story. Keep your eyes on where you want to grow rather than minor bumps.",
+      "love": "Focus on the warmth you’ve built together rather than a passing hiccup.",
+      "work": "Connect today’s effort to your longer-term goals to renew your drive.",
+      "money": "Invest your resources in things that grow in value over time.",
+      "advice": "Picture one joyful milestone you’d love to reach this month."
+    }
+  },
+  {
+    "id": "30th-112",
+    "ko": {
+      "name": "짜랑고우거",
+      "energy": "장대한 도약의 에너지",
+      "title": "조금 더 넓게 바라보면 멋진 길이 열려요.",
+      "message": "오늘의 작은 변수는 더 큰 그림으로 가는 자연스러운 과정이에요. 당장의 사소한 일에 흔들리지 말고 당신이 바라는 미래의 방향을 떠올려보세요.",
+      "love": "작은 서운함보다 그동안 함께 쌓아온 좋은 기억을 먼저 떠올려봐요.",
+      "work": "눈앞의 작업이 앞으로 어떤 경험으로 이어질지 그려보면 의욕이 살아나요.",
+      "money": "단기적인 이익보다 장기적으로 나를 성장시키는 곳에 마음을 써보세요.",
+      "advice": "이번 달 안에 이루고 싶은 기분 좋은 목표 하나를 떠올려보세요."
+    },
+    "en": {
+      "name": "Kommo-o",
+      "energy": "The energy of wide horizons",
+      "title": "Lift your gaze—a bigger path is opening ahead.",
+      "message": "Today’s small detours are just stepping stones in a much larger story. Keep your eyes on where you want to grow rather than minor bumps.",
+      "love": "Focus on the warmth you’ve built together rather than a passing hiccup.",
+      "work": "Connect today’s effort to your longer-term goals to renew your drive.",
+      "money": "Invest your resources in things that grow in value over time.",
+      "advice": "Picture one joyful milestone you’d love to reach this month."
+    }
+  },
+  {
+    "id": "30th-113",
+    "ko": {
+      "name": "나옹",
+      "energy": "열린 가능성의 에너지",
+      "title": "지금의 당신에게 맞는 길을 골라도 괜찮아요.",
+      "message": "선택지가 많다고 오늘 모든 답을 정할 필요는 없어요. 나옹처럼 여러 가능성을 열어두고 지금 마음이 끌리는 한 가지를 살펴보세요. 나중에 방향을 바꿔도 괜찮아요.",
+      "love": "다른 사람의 기준보다 편안한 관계의 방식을 찾아보세요.",
+      "work": "선택지의 장단점을 적고, 작은 시험부터 해보세요.",
+      "money": "비교는 도움이 되지만 모든 조건을 완벽히 맞추려 애쓰지 마요.",
+      "advice": "두 가지 선택지의 좋은 점을 하나씩 적어보세요."
+    },
+    "en": {
+      "name": "Meowth",
+      "energy": "The energy of possibility",
+      "title": "Choose a path that fits who you are now.",
+      "message": "Having many options doesn’t mean you need every answer today. Like Meowth, stay open and explore one possibility that interests you. It’s okay to change direction later.",
+      "love": "Find a comfortable way to connect instead of following someone else’s rules.",
+      "work": "List the pros and cons, then start with a small test.",
+      "money": "Comparison helps, but you don’t need to optimize every tiny detail.",
+      "advice": "Write down one good thing about each of two options."
+    }
+  },
+  {
+    "id": "30th-114",
+    "ko": {
+      "name": "캥카",
+      "energy": "열린 가능성의 에너지",
+      "title": "지금의 당신에게 맞는 길을 골라도 괜찮아요.",
+      "message": "선택지가 많다고 오늘 모든 답을 정할 필요는 없어요. 캥카처럼 여러 가능성을 열어두고 지금 마음이 끌리는 한 가지를 살펴보세요. 나중에 방향을 바꿔도 괜찮아요.",
+      "love": "다른 사람의 기준보다 편안한 관계의 방식을 찾아보세요.",
+      "work": "선택지의 장단점을 적고, 작은 시험부터 해보세요.",
+      "money": "비교는 도움이 되지만 모든 조건을 완벽히 맞추려 애쓰지 마요.",
+      "advice": "두 가지 선택지의 좋은 점을 하나씩 적어보세요."
+    },
+    "en": {
+      "name": "Kangaskhan",
+      "energy": "The energy of possibility",
+      "title": "Choose a path that fits who you are now.",
+      "message": "Having many options doesn’t mean you need every answer today. Like Kangaskhan, stay open and explore one possibility that interests you. It’s okay to change direction later.",
+      "love": "Find a comfortable way to connect instead of following someone else’s rules.",
+      "work": "List the pros and cons, then start with a small test.",
+      "money": "Comparison helps, but you don’t need to optimize every tiny detail.",
+      "advice": "Write down one good thing about each of two options."
+    }
+  },
+  {
+    "id": "30th-115",
+    "ko": {
+      "name": "메타몽",
+      "energy": "편안한 충전의 에너지",
+      "title": "쉬어가도 당신의 가치는 줄어들지 않아요.",
+      "message": "계속 달리느라 마음이 지쳤다면 오늘은 회복에 자리를 내주세요. 할 일을 조금 덜어내고 식사와 휴식을 챙겨보세요. 아무것도 증명하지 않는 시간도 필요해요.",
+      "love": "무언가를 해내는 만남보다 편하게 함께하는 시간을 골라요.",
+      "work": "중요한 일부터 처리하고, 불필요한 일은 줄여보세요.",
+      "money": "지친 마음으로 즉흥 소비하기보다 잠깐 쉬고 다시 생각해요.",
+      "advice": "편안한 자리에서 10분만 조용히 쉬어보세요."
+    },
+    "en": {
+      "name": "Ditto",
+      "energy": "The energy of recharging",
+      "title": "Resting doesn’t make you any less worthy.",
+      "message": "If constant motion has worn you down, make space for recovery today. Lighten the to-do list and take care of meals and rest. You deserve time that proves nothing.",
+      "love": "Choose comfortable time together over an ambitious plan.",
+      "work": "Handle the essentials first and trim unnecessary tasks.",
+      "money": "If tiredness is driving an impulse purchase, rest before deciding.",
+      "advice": "Find a comfortable spot and take ten quiet minutes to rest."
+    }
+  },
+  {
+    "id": "30th-116",
+    "ko": {
+      "name": "이브이",
+      "energy": "열린 가능성의 에너지",
+      "title": "지금의 당신에게 맞는 길을 골라도 괜찮아요.",
+      "message": "선택지가 많다고 오늘 모든 답을 정할 필요는 없어요. 이브이처럼 여러 가능성을 열어두고 지금 마음이 끌리는 한 가지를 살펴보세요. 나중에 방향을 바꿔도 괜찮아요.",
+      "love": "다른 사람의 기준보다 편안한 관계의 방식을 찾아보세요.",
+      "work": "선택지의 장단점을 적고, 작은 시험부터 해보세요.",
+      "money": "비교는 도움이 되지만 모든 조건을 완벽히 맞추려 애쓰지 마요.",
+      "advice": "두 가지 선택지의 좋은 점을 하나씩 적어보세요."
+    },
+    "en": {
+      "name": "Eevee",
+      "energy": "The energy of possibility",
+      "title": "Choose a path that fits who you are now.",
+      "message": "Having many options doesn’t mean you need every answer today. Like Eevee, stay open and explore one possibility that interests you. It’s okay to change direction later.",
+      "love": "Find a comfortable way to connect instead of following someone else’s rules.",
+      "work": "List the pros and cons, then start with a small test.",
+      "money": "Comparison helps, but you don’t need to optimize every tiny detail.",
+      "advice": "Write down one good thing about each of two options."
+    }
+  },
+  {
+    "id": "30th-117",
+    "ko": {
+      "name": "이브이",
+      "energy": "열린 가능성의 에너지",
+      "title": "지금의 당신에게 맞는 길을 골라도 괜찮아요.",
+      "message": "선택지가 많다고 오늘 모든 답을 정할 필요는 없어요. 이브이처럼 여러 가능성을 열어두고 지금 마음이 끌리는 한 가지를 살펴보세요. 나중에 방향을 바꿔도 괜찮아요.",
+      "love": "다른 사람의 기준보다 편안한 관계의 방식을 찾아보세요.",
+      "work": "선택지의 장단점을 적고, 작은 시험부터 해보세요.",
+      "money": "비교는 도움이 되지만 모든 조건을 완벽히 맞추려 애쓰지 마요.",
+      "advice": "두 가지 선택지의 좋은 점을 하나씩 적어보세요."
+    },
+    "en": {
+      "name": "Eevee",
+      "energy": "The energy of possibility",
+      "title": "Choose a path that fits who you are now.",
+      "message": "Having many options doesn’t mean you need every answer today. Like Eevee, stay open and explore one possibility that interests you. It’s okay to change direction later.",
+      "love": "Find a comfortable way to connect instead of following someone else’s rules.",
+      "work": "List the pros and cons, then start with a small test.",
+      "money": "Comparison helps, but you don’t need to optimize every tiny detail.",
+      "advice": "Write down one good thing about each of two options."
+    }
+  },
+  {
+    "id": "30th-118",
+    "ko": {
+      "name": "이브이",
+      "energy": "열린 가능성의 에너지",
+      "title": "지금의 당신에게 맞는 길을 골라도 괜찮아요.",
+      "message": "선택지가 많다고 오늘 모든 답을 정할 필요는 없어요. 이브이처럼 여러 가능성을 열어두고 지금 마음이 끌리는 한 가지를 살펴보세요. 나중에 방향을 바꿔도 괜찮아요.",
+      "love": "다른 사람의 기준보다 편안한 관계의 방식을 찾아보세요.",
+      "work": "선택지의 장단점을 적고, 작은 시험부터 해보세요.",
+      "money": "비교는 도움이 되지만 모든 조건을 완벽히 맞추려 애쓰지 마요.",
+      "advice": "두 가지 선택지의 좋은 점을 하나씩 적어보세요."
+    },
+    "en": {
+      "name": "Eevee",
+      "energy": "The energy of possibility",
+      "title": "Choose a path that fits who you are now.",
+      "message": "Having many options doesn’t mean you need every answer today. Like Eevee, stay open and explore one possibility that interests you. It’s okay to change direction later.",
+      "love": "Find a comfortable way to connect instead of following someone else’s rules.",
+      "work": "List the pros and cons, then start with a small test.",
+      "money": "Comparison helps, but you don’t need to optimize every tiny detail.",
+      "advice": "Write down one good thing about each of two options."
+    }
+  },
+  {
+    "id": "30th-119",
+    "ko": {
+      "name": "잠만보",
+      "energy": "편안한 충전의 에너지",
+      "title": "쉬어가도 당신의 가치는 줄어들지 않아요.",
+      "message": "계속 달리느라 마음이 지쳤다면 오늘은 회복에 자리를 내주세요. 할 일을 조금 덜어내고 식사와 휴식을 챙겨보세요. 아무것도 증명하지 않는 시간도 필요해요.",
+      "love": "무언가를 해내는 만남보다 편하게 함께하는 시간을 골라요.",
+      "work": "중요한 일부터 처리하고, 불필요한 일은 줄여보세요.",
+      "money": "지친 마음으로 즉흥 소비하기보다 잠깐 쉬고 다시 생각해요.",
+      "advice": "편안한 자리에서 10분만 조용히 쉬어보세요."
+    },
+    "en": {
+      "name": "Snorlax",
+      "energy": "The energy of recharging",
+      "title": "Resting doesn’t make you any less worthy.",
+      "message": "If constant motion has worn you down, make space for recovery today. Lighten the to-do list and take care of meals and rest. You deserve time that proves nothing.",
+      "love": "Choose comfortable time together over an ambitious plan.",
+      "work": "Handle the essentials first and trim unnecessary tasks.",
+      "money": "If tiredness is driving an impulse purchase, rest before deciding.",
+      "advice": "Find a comfortable spot and take ten quiet minutes to rest."
+    }
+  },
+  {
+    "id": "30th-120",
+    "ko": {
+      "name": "푸푸린",
+      "energy": "자유로운 조화의 에너지",
+      "title": "어디에나 자연스럽게 스며드는 기분 좋은 날이에요.",
+      "message": "특별히 애쓰지 않아도 주변과 편안하게 어우러지는 흐름이 찾아와요. 마음을 가볍게 열어두면 예상치 못한 즐거운 우연이 다가올 수 있어요.",
+      "love": "격식 없는 가벼운 만남이나 대화가 의외로 깊은 웃음을 선사해요.",
+      "work": "여러 사람의 의견을 부드럽게 이어주는 역할이 돋보이는 하루예요.",
+      "money": "실용적이면서도 오래 만족할 수 있는 선택과 인연이 닿아 있어요.",
+      "advice": "평소와 조금 다른 길로 걷거나 새로운 메뉴를 가볍게 골라보세요."
+    },
+    "en": {
+      "name": "Igglybuff",
+      "energy": "The energy of easy harmony",
+      "title": "A light, welcoming rhythm follows you everywhere today.",
+      "message": "Without forcing anything, you naturally blend into good moments today. Keeping an open, unhurried mind invites pleasant surprises.",
+      "love": "Casual, unscripted time together brings the warmest laughs.",
+      "work": "Your calm way of bridging different viewpoints shines today.",
+      "money": "Practical, everyday choices bring the most lasting satisfaction.",
+      "advice": "Take a slightly different route or try a new small treat today."
+    }
+  },
+  {
+    "id": "30th-121",
+    "ko": {
+      "name": "루기아",
+      "energy": "자유로운 조화의 에너지",
+      "title": "어디에나 자연스럽게 스며드는 기분 좋은 날이에요.",
+      "message": "특별히 애쓰지 않아도 주변과 편안하게 어우러지는 흐름이 찾아와요. 마음을 가볍게 열어두면 예상치 못한 즐거운 우연이 다가올 수 있어요.",
+      "love": "격식 없는 가벼운 만남이나 대화가 의외로 깊은 웃음을 선사해요.",
+      "work": "여러 사람의 의견을 부드럽게 이어주는 역할이 돋보이는 하루예요.",
+      "money": "실용적이면서도 오래 만족할 수 있는 선택과 인연이 닿아 있어요.",
+      "advice": "평소와 조금 다른 길로 걷거나 새로운 메뉴를 가볍게 골라보세요."
+    },
+    "en": {
+      "name": "Lugia",
+      "energy": "The energy of easy harmony",
+      "title": "A light, welcoming rhythm follows you everywhere today.",
+      "message": "Without forcing anything, you naturally blend into good moments today. Keeping an open, unhurried mind invites pleasant surprises.",
+      "love": "Casual, unscripted time together brings the warmest laughs.",
+      "work": "Your calm way of bridging different viewpoints shines today.",
+      "money": "Practical, everyday choices bring the most lasting satisfaction.",
+      "advice": "Take a slightly different route or try a new small treat today."
+    }
+  },
+  {
+    "id": "30th-122",
+    "ko": {
+      "name": "히스이 조로아",
+      "energy": "가벼운 유머의 에너지",
+      "title": "진지했던 하루에 웃음을 조금 더해보세요.",
+      "message": "오늘은 작은 실수를 오래 붙잡지 않아도 괜찮아요. 재미있는 시선으로 상황을 다시 보면 긴장이 조금 풀릴 수 있어요. 다만 농담도 서로 편안한 선 안에서 즐겨요.",
+      "love": "함께 웃을 수 있는 가벼운 이야기를 나눠보세요.",
+      "work": "막힌 일이 있다면 방식이나 환경을 잠깐 바꿔보세요.",
+      "money": "재미를 위한 소비에는 먼저 작은 한도를 정해요.",
+      "advice": "좋아하는 짧은 영상이나 재미있는 이야기를 즐겨보세요."
+    },
+    "en": {
+      "name": "Hisuian Zorua",
+      "energy": "The energy of playfulness",
+      "title": "Add a little laughter to a serious day.",
+      "message": "You don’t have to hold on to a small mistake all day. A playful perspective might ease the tension. Keep the jokes kind and comfortable for everyone.",
+      "love": "Share something light that you can both smile about.",
+      "work": "If you feel stuck, briefly change your method or surroundings.",
+      "money": "Set a small limit for spending purely for fun.",
+      "advice": "Enjoy a favorite short video or a funny story."
+    }
+  },
+  {
+    "id": "30th-123",
+    "ko": {
+      "name": "히스이 조로아크",
+      "energy": "고요한 직감의 에너지",
+      "title": "조용히 들여다보면, 답이 더 선명해져요.",
+      "message": "오늘은 빠른 대답보다 잠깐의 여유가 잘 어울려요. 주변의 소리를 조금 줄이고 내 마음이 편안해지는 선택을 살펴보세요. 서두르지 않아도 괜찮아요.",
+      "love": "말뿐 아니라 상대가 보여주는 작은 배려에도 주목해보세요.",
+      "work": "결론을 내리기 전에 놓친 정보가 없는지 차분히 확인해요.",
+      "money": "급한 제안일수록 조건을 읽어보세요. 모르는 부분은 질문해요.",
+      "advice": "알림을 끄고 10분간 조용히 생각을 정리해보세요."
+    },
+    "en": {
+      "name": "Hisuian Zoroark",
+      "energy": "The energy of quiet intuition",
+      "title": "A quiet moment can make the answer clearer.",
+      "message": "A pause may serve you better than a quick reply today. Turn down the noise and notice which choice feels calm and grounded. There’s no need to rush.",
+      "love": "Notice the little acts of care, not just the words.",
+      "work": "Check for missing information before drawing a conclusion.",
+      "money": "Read the terms of urgent offers. Ask about anything you don’t understand.",
+      "advice": "Turn off notifications and spend ten quiet minutes sorting your thoughts."
+    }
+  },
+  {
+    "id": "30th-124",
+    "ko": {
+      "name": "메테노",
+      "energy": "자유로운 조화의 에너지",
+      "title": "어디에나 자연스럽게 스며드는 기분 좋은 날이에요.",
+      "message": "특별히 애쓰지 않아도 주변과 편안하게 어우러지는 흐름이 찾아와요. 마음을 가볍게 열어두면 예상치 못한 즐거운 우연이 다가올 수 있어요.",
+      "love": "격식 없는 가벼운 만남이나 대화가 의외로 깊은 웃음을 선사해요.",
+      "work": "여러 사람의 의견을 부드럽게 이어주는 역할이 돋보이는 하루예요.",
+      "money": "실용적이면서도 오래 만족할 수 있는 선택과 인연이 닿아 있어요.",
+      "advice": "평소와 조금 다른 길로 걷거나 새로운 메뉴를 가볍게 골라보세요."
+    },
+    "en": {
+      "name": "Minior",
+      "energy": "The energy of easy harmony",
+      "title": "A light, welcoming rhythm follows you everywhere today.",
+      "message": "Without forcing anything, you naturally blend into good moments today. Keeping an open, unhurried mind invites pleasant surprises.",
+      "love": "Casual, unscripted time together brings the warmest laughs.",
+      "work": "Your calm way of bridging different viewpoints shines today.",
+      "money": "Practical, everyday choices bring the most lasting satisfaction.",
+      "advice": "Take a slightly different route or try a new small treat today."
+    }
+  },
+  {
+    "id": "30th-125",
+    "ko": {
+      "name": "파밀리쥐",
+      "energy": "자유로운 조화의 에너지",
+      "title": "어디에나 자연스럽게 스며드는 기분 좋은 날이에요.",
+      "message": "특별히 애쓰지 않아도 주변과 편안하게 어우러지는 흐름이 찾아와요. 마음을 가볍게 열어두면 예상치 못한 즐거운 우연이 다가올 수 있어요.",
+      "love": "격식 없는 가벼운 만남이나 대화가 의외로 깊은 웃음을 선사해요.",
+      "work": "여러 사람의 의견을 부드럽게 이어주는 역할이 돋보이는 하루예요.",
+      "money": "실용적이면서도 오래 만족할 수 있는 선택과 인연이 닿아 있어요.",
+      "advice": "평소와 조금 다른 길로 걷거나 새로운 메뉴를 가볍게 골라보세요."
+    },
+    "en": {
+      "name": "Maushold",
+      "energy": "The energy of easy harmony",
+      "title": "A light, welcoming rhythm follows you everywhere today.",
+      "message": "Without forcing anything, you naturally blend into good moments today. Keeping an open, unhurried mind invites pleasant surprises.",
+      "love": "Casual, unscripted time together brings the warmest laughs.",
+      "work": "Your calm way of bridging different viewpoints shines today.",
+      "money": "Practical, everyday choices bring the most lasting satisfaction.",
+      "advice": "Take a slightly different route or try a new small treat today."
+    }
+  },
+  {
+    "id": "30th-129",
+    "ko": {
+      "name": "알로라 나시",
+      "energy": "새로운 시작의 에너지",
+      "title": "아주 작은 시작에도 가능성이 담겨 있어요.",
+      "message": "처음부터 능숙하지 않아도 괜찮아요. 오늘은 배우고 싶은 것이나 해보고 싶은 일에 작은 씨앗을 심어보세요. 다른 사람과 비교하기보다 어제의 나보다 한 발만 나아가 보세요.",
+      "love": "꾸밈없는 관심을 보여주세요. 자연스러움이 잘 어울려요.",
+      "work": "모르는 것을 질문하고, 배운 내용을 짧게 기록해요.",
+      "money": "새로운 계획에는 작고 현실적인 예산부터 세워보세요.",
+      "advice": "배우고 싶은 것의 첫 문장이나 첫 페이지를 읽어보세요."
+    },
+    "en": {
+      "name": "Alolan Exeggutor",
+      "energy": "The energy of beginnings",
+      "title": "Even the smallest beginning holds possibility.",
+      "message": "You don’t have to be good at something right away. Plant a little seed for a skill or idea you’d like to explore. Move one step beyond yesterday without comparing yourself.",
+      "love": "Show simple, genuine interest. There’s no need to put on a performance.",
+      "work": "Ask about what you don’t know and make a short note of what you learn.",
+      "money": "Give a new plan a small, realistic starting budget.",
+      "advice": "Read the first page of something you’d like to learn."
+    }
+  },
+  {
+    "id": "30th-130",
+    "ko": {
+      "name": "파이어",
+      "energy": "고요한 직감의 에너지",
+      "title": "조용히 들여다보면, 답이 더 선명해져요.",
+      "message": "오늘은 빠른 대답보다 잠깐의 여유가 잘 어울려요. 주변의 소리를 조금 줄이고 내 마음이 편안해지는 선택을 살펴보세요. 서두르지 않아도 괜찮아요.",
+      "love": "말뿐 아니라 상대가 보여주는 작은 배려에도 주목해보세요.",
+      "work": "결론을 내리기 전에 놓친 정보가 없는지 차분히 확인해요.",
+      "money": "급한 제안일수록 조건을 읽어보세요. 모르는 부분은 질문해요.",
+      "advice": "알림을 끄고 10분간 조용히 생각을 정리해보세요."
+    },
+    "en": {
+      "name": "Moltres",
+      "energy": "The energy of quiet intuition",
+      "title": "A quiet moment can make the answer clearer.",
+      "message": "A pause may serve you better than a quick reply today. Turn down the noise and notice which choice feels calm and grounded. There’s no need to rush.",
+      "love": "Notice the little acts of care, not just the words.",
+      "work": "Check for missing information before drawing a conclusion.",
+      "money": "Read the terms of urgent offers. Ask about anything you don’t understand.",
+      "advice": "Turn off notifications and spend ten quiet minutes sorting your thoughts."
+    }
+  },
+  {
+    "id": "30th-131",
+    "ko": {
+      "name": "라프라스",
+      "energy": "단단한 안정의 에너지",
+      "title": "당신의 페이스를 지키는 것도 능력이에요.",
+      "message": "주변이 바쁘게 움직여도 같은 속도로 달릴 필요는 없어요. 차분하게 우선순위를 정하고 할 수 있는 만큼만 해보세요. 오늘의 힘은 안정감에서 나와요.",
+      "love": "편하게 곁에 있어주는 시간이 관계에 힘을 더해줘요.",
+      "work": "해야 할 일과 나중에 해도 되는 일을 나눠보세요.",
+      "money": "예산 한도를 먼저 정하면 불필요한 고민이 줄어들어요.",
+      "advice": "오늘 할 일 세 가지만 적고, 하나씩 진행해보세요."
+    },
+    "en": {
+      "name": "Lapras",
+      "energy": "The energy of stability",
+      "title": "Keeping your own pace is a strength.",
+      "message": "You don’t need to match everyone else’s speed. Set calm priorities and work within your capacity. Today’s strength comes from feeling steady, not hurried.",
+      "love": "Comfortable time together can be its own kind of care.",
+      "work": "Separate what needs doing now from what can wait.",
+      "money": "Set a spending limit first to make everyday choices easier.",
+      "advice": "Write down three priorities and tackle them one at a time."
+    }
+  },
+  {
+    "id": "30th-132",
+    "ko": {
+      "name": "프리져",
+      "energy": "깊은 집중의 에너지",
+      "title": "당신의 생각을 믿되, 새로운 시선도 남겨둬요.",
+      "message": "오늘은 한 가지에 깊이 집중하기 좋은 분위기를 만들어보세요. 자신만의 생각을 정리한 뒤 다른 관점도 들어보면 더 균형 있는 답을 찾을 수 있어요. 강함은 유연함과도 함께해요.",
+      "love": "마음을 단정 짓기 전에 상대의 이야기를 끝까지 들어봐요.",
+      "work": "방해 요소를 하나 줄이고 중요한 문제에 차분히 집중해요.",
+      "money": "느낌만으로 결정하지 말고 필요한 정보를 확인해보세요.",
+      "advice": "20분 동안 한 가지 일만 하는 시간을 만들어보세요."
+    },
+    "en": {
+      "name": "Articuno",
+      "energy": "The energy of focus",
+      "title": "Trust your thinking, and leave room for another view.",
+      "message": "Create a little space to focus deeply on one thing today. Sort out your own thoughts, then listen to another perspective for a more balanced answer. Strength can be flexible too.",
+      "love": "Hear the whole story before deciding what someone means.",
+      "work": "Remove one distraction and give an important problem calm attention.",
+      "money": "Check the information you need instead of deciding on a feeling alone.",
+      "advice": "Make twenty minutes for doing just one thing."
+    }
+  },
+  {
+    "id": "30th-133",
+    "ko": {
+      "name": "썬더",
+      "energy": "단단한 의지의 에너지",
+      "title": "작은 약속을 지키며 자신감을 쌓아봐요.",
+      "message": "크게 이기려 애쓰기보다 오늘 할 수 있는 한 가지에 힘을 모아보세요. 지키기 쉬운 목표를 정하고 끝까지 마무리하면, 다음 걸음도 조금 더 단단해질 수 있어요.",
+      "love": "맞고 틀림을 가리기보다 서로의 마음을 이해하는 데 집중해요.",
+      "work": "어려운 일을 작은 단계로 나누고, 첫 단계부터 해보세요.",
+      "money": "즉흥적인 선택보다 미리 정한 소비 기준을 지켜보세요.",
+      "advice": "오늘 지킬 수 있는 작은 약속 하나를 적어보세요."
+    },
+    "en": {
+      "name": "Zapdos",
+      "energy": "The energy of resolve",
+      "title": "Build confidence by keeping one small promise.",
+      "message": "Rather than trying to win big, bring your energy to one manageable thing today. Set an achievable goal and finish it. A small promise kept can make the next step feel steadier.",
+      "love": "Focus on understanding each other rather than deciding who is right.",
+      "work": "Break a difficult task into small steps, then begin with the first.",
+      "money": "Keep to a spending guideline you set before the impulse arrives.",
+      "advice": "Write down one small promise you can keep today."
+    }
+  },
+  {
+    "id": "30th-134",
+    "ko": {
+      "name": "스트린더",
+      "energy": "밝은 연결의 에너지",
+      "title": "반가운 인사 하나가 행운을 깨워요.",
+      "message": "오늘은 혼자 잘하려 애쓰기보다 누군가와 마음을 나눠보세요. 짧은 안부나 작은 제안이 평범한 하루에 기분 좋은 전기를 더해줄 수 있어요.",
+      "love": "먼저 가볍게 안부를 건네세요. 부담 없는 대화가 거리를 좁혀줘요.",
+      "work": "아이디어를 혼자 품지 말고 나눠보세요. 함께할 때 더 좋은 답이 보여요.",
+      "money": "작은 지출이 모이지 않도록, 결제 전에 한 번만 더 살펴보세요.",
+      "advice": "고마웠던 사람에게 짧은 메시지를 보내보세요."
+    },
+    "en": {
+      "name": "Toxtricity",
+      "energy": "The energy of connection",
+      "title": "A little hello can spark something good.",
+      "message": "You don’t have to do everything alone today. A warm check-in or a small invitation could add a welcome spark to an ordinary day.",
+      "love": "Make the first move with a friendly hello. Keep the conversation light.",
+      "work": "Share the idea you’ve been keeping to yourself. A fresh perspective may help.",
+      "money": "Small purchases add up. Take one extra look before you pay.",
+      "advice": "Send a short thank-you message to someone you appreciate."
+    }
+  },
+  {
+    "id": "30th-135",
+    "ko": {
+      "name": "모르페코",
+      "energy": "반짝이는 영감의 에너지",
+      "title": "스쳐 지나가는 아이디어에 행운이 숨어 있어요.",
+      "message": "평범한 순간에 문득 떠오른 생각이나 우연한 대화가 오늘의 작은 보물이 될 수 있어요. 잊기 전에 가볍게 메모해두면 곧 쓸모가 생길 거예요.",
+      "love": "짧고 유쾌한 메시지 하나가 상대의 하루를 환하게 밝혀줘요.",
+      "work": "새로운 방식을 짧게 실험해보기 딱 좋은 날이에요. 가볍게 시도해보세요.",
+      "money": "작은 혜택이나 포인트, 놓치고 있던 할인을 챙기기 좋은 흐름이에요.",
+      "advice": "오늘 떠오른 좋은 생각 한 줄을 메모장에 바로 적어두세요."
+    },
+    "en": {
+      "name": "Morpeko",
+      "energy": "The energy of bright inspiration",
+      "title": "A fleeting idea may hold today’s lucky spark.",
+      "message": "A sudden thought or casual chat could turn into a tiny gem today. Jot it down before it slips away—it may come in handy sooner than you think.",
+      "love": "A short, playful message can brighten someone’s entire afternoon.",
+      "work": "It’s a great day to run a small, low-stakes experiment with a new approach.",
+      "money": "Keep an eye out for small perks, rewards, or savings you already have.",
+      "advice": "Capture one bright thought in a quick note before it fades."
+    }
+  },
+  {
+    "id": "30th-136",
+    "ko": {
+      "name": "흔들풍손",
+      "energy": "별빛 직감의 에너지",
+      "title": "마음이 먼저 알아챈 힌트를 믿어봐요.",
+      "message": "복잡하게 따져보기 전에 내 안의 조용한 느낌에 귀 기울여보세요. 오늘은 차분한 통찰과 신비로운 타이밍이 당신 편에 서 줄 거예요.",
+      "love": "말 사이의 여백과 표정에서 상대의 진심을 부드럽게 읽어낼 수 있어요.",
+      "work": "조용한 환경에서 혼자 집중하는 짧은 시간이 큰 돌파구를 만들어줘요.",
+      "money": "정보를 한 번 더 살펴보면 숨겨진 좋은 조건을 발견할 수 있어요.",
+      "advice": "잠시 화면을 내려놓고 오늘의 기분을 한 단어로 떠올려보세요."
+    },
+    "en": {
+      "name": "Drifloon",
+      "energy": "The energy of starlit intuition",
+      "title": "Trust the quiet hint your heart noticed first.",
+      "message": "Before overthinking every detail, listen to your calm inner sense. Quiet insight and gentle timing are on your side today.",
+      "love": "You can read the warmth between the lines with extra clarity today.",
+      "work": "A short pocket of quiet, uninterrupted focus can unlock a big breakthrough.",
+      "money": "Reading the fine print carefully may reveal a better option.",
+      "advice": "Step away from screens for five minutes and check in with how you feel."
+    }
+  },
+  {
+    "id": "30th-137",
+    "ko": {
+      "name": "샹델라",
+      "energy": "별빛 직감의 에너지",
+      "title": "마음이 먼저 알아챈 힌트를 믿어봐요.",
+      "message": "복잡하게 따져보기 전에 내 안의 조용한 느낌에 귀 기울여보세요. 오늘은 차분한 통찰과 신비로운 타이밍이 당신 편에 서 줄 거예요.",
+      "love": "말 사이의 여백과 표정에서 상대의 진심을 부드럽게 읽어낼 수 있어요.",
+      "work": "조용한 환경에서 혼자 집중하는 짧은 시간이 큰 돌파구를 만들어줘요.",
+      "money": "정보를 한 번 더 살펴보면 숨겨진 좋은 조건을 발견할 수 있어요.",
+      "advice": "잠시 화면을 내려놓고 오늘의 기분을 한 단어로 떠올려보세요."
+    },
+    "en": {
+      "name": "Chandelure",
+      "energy": "The energy of starlit intuition",
+      "title": "Trust the quiet hint your heart noticed first.",
+      "message": "Before overthinking every detail, listen to your calm inner sense. Quiet insight and gentle timing are on your side today.",
+      "love": "You can read the warmth between the lines with extra clarity today.",
+      "work": "A short pocket of quiet, uninterrupted focus can unlock a big breakthrough.",
+      "money": "Reading the fine print carefully may reveal a better option.",
+      "advice": "Step away from screens for five minutes and check in with how you feel."
+    }
+  },
+  {
+    "id": "30th-138",
+    "ko": {
+      "name": "루가루암",
+      "energy": "단단한 의지의 에너지",
+      "title": "작은 약속을 지키며 자신감을 쌓아봐요.",
+      "message": "크게 이기려 애쓰기보다 오늘 할 수 있는 한 가지에 힘을 모아보세요. 지키기 쉬운 목표를 정하고 끝까지 마무리하면, 다음 걸음도 조금 더 단단해질 수 있어요.",
+      "love": "맞고 틀림을 가리기보다 서로의 마음을 이해하는 데 집중해요.",
+      "work": "어려운 일을 작은 단계로 나누고, 첫 단계부터 해보세요.",
+      "money": "즉흥적인 선택보다 미리 정한 소비 기준을 지켜보세요.",
+      "advice": "오늘 지킬 수 있는 작은 약속 하나를 적어보세요."
+    },
+    "en": {
+      "name": "Lycanroc",
+      "energy": "The energy of resolve",
+      "title": "Build confidence by keeping one small promise.",
+      "message": "Rather than trying to win big, bring your energy to one manageable thing today. Set an achievable goal and finish it. A small promise kept can make the next step feel steadier.",
+      "love": "Focus on understanding each other rather than deciding who is right.",
+      "work": "Break a difficult task into small steps, then begin with the first.",
+      "money": "Keep to a spending guideline you set before the impulse arrives.",
+      "advice": "Write down one small promise you can keep today."
+    }
+  },
+  {
+    "id": "30th-139",
+    "ko": {
+      "name": "알로라 나옹",
+      "energy": "열린 가능성의 에너지",
+      "title": "지금의 당신에게 맞는 길을 골라도 괜찮아요.",
+      "message": "선택지가 많다고 오늘 모든 답을 정할 필요는 없어요. 나옹처럼 여러 가능성을 열어두고 지금 마음이 끌리는 한 가지를 살펴보세요. 나중에 방향을 바꿔도 괜찮아요.",
+      "love": "다른 사람의 기준보다 편안한 관계의 방식을 찾아보세요.",
+      "work": "선택지의 장단점을 적고, 작은 시험부터 해보세요.",
+      "money": "비교는 도움이 되지만 모든 조건을 완벽히 맞추려 애쓰지 마요.",
+      "advice": "두 가지 선택지의 좋은 점을 하나씩 적어보세요."
+    },
+    "en": {
+      "name": "Alolan Meowth",
+      "energy": "The energy of possibility",
+      "title": "Choose a path that fits who you are now.",
+      "message": "Having many options doesn’t mean you need every answer today. Like Meowth, stay open and explore one possibility that interests you. It’s okay to change direction later.",
+      "love": "Find a comfortable way to connect instead of following someone else’s rules.",
+      "work": "List the pros and cons, then start with a small test.",
+      "money": "Comparison helps, but you don’t need to optimize every tiny detail.",
+      "advice": "Write down one good thing about each of two options."
+    }
+  },
+  {
+    "id": "30th-140",
+    "ko": {
+      "name": "곤율랭",
+      "energy": "고요한 매력의 에너지",
+      "title": "나만의 리듬을 지킬 때 가장 빛나요.",
+      "message": "모두와 같은 방식으로 움직이지 않아도 괜찮아요. 오늘은 남들의 시선에서 한 걸음 벗어나 내가 진짜 원하는 방향을 차분히 골라보세요.",
+      "love": "억지로 맞추기보다 솔직한 나다움을 보여줄 때 관계가 더 편안해져요.",
+      "work": "남들이 놓치기 쉬운 디테일을 짚어내는 예리함이 빛나는 날이에요.",
+      "money": "유행에 휩쓸리는 소비보다 정말 내 취향인 것만 골라보세요.",
+      "advice": "오늘 하루만큼은 남의 기준보다 내 마음이 편한 선택을 해보세요."
+    },
+    "en": {
+      "name": "Scraggy",
+      "energy": "The energy of quiet poise",
+      "title": "You shine brightest when you keep your own rhythm.",
+      "message": "You don’t need to move like everyone else. Step back from outside noise today and choose the direction that genuinely fits you.",
+      "love": "Being comfortably yourself makes every connection feel lighter.",
+      "work": "Your eye for details others overlook is a quiet advantage today.",
+      "money": "Skip passing trends and choose only what truly suits your taste.",
+      "advice": "Make at least one choice today purely for your own peace of mind."
+    }
+  },
+  {
+    "id": "30th-141",
+    "ko": {
+      "name": "가라르 나옹",
+      "energy": "정교한 완성의 에너지",
+      "title": "작은 마무리가 오늘의 품격을 높여줘요.",
+      "message": "새로운 일을 벌이기보다 지금 손에 쥔 일을 깔끔하게 다듬기 좋은 날이에요. 세심한 한 번의 확인이 큰 차이를 만들어줘요.",
+      "love": "상대가 지나가듯 한 말을 기억해 주면 따뜻한 감동이 전해져요.",
+      "work": "제출하거나 공유하기 전에 마지막 5분만 들여다보세요. 완성도가 눈에 띄게 올라가요.",
+      "money": "오래 쓸 물건이라면 당장의 가격보다 품질과 내구성을 먼저 살펴봐요.",
+      "advice": "미완성으로 남겨둔 작은 일 하나를 오늘 깔끔히 마무리해보세요."
+    },
+    "en": {
+      "name": "Galarian Meowth",
+      "energy": "The energy of fine craft",
+      "title": "A thoughtful finish elevates everything you do today.",
+      "message": "Rather than juggling something brand new, polish what is already in your hands. One careful final check can make all the difference.",
+      "love": "Remembering a small detail someone mentioned earlier means more than you think.",
+      "work": "Give yourself five quiet minutes to review before sharing your work.",
+      "money": "For items you use daily, favor lasting quality over a quick bargain.",
+      "advice": "Wrap up one small unfinished task cleanly today."
+    }
+  },
+  {
+    "id": "30th-142",
+    "ko": {
+      "name": "타부자고",
+      "energy": "단단한 중심의 에너지",
+      "title": "흔들리지 않는 기준 하나가 하루를 지켜줘요.",
+      "message": "주변이 분주할수록 나만의 원칙을 차분히 세워보세요. 단단한 마음은 서두르지 않아도 결국 원하는 곳에 닿게 해줘요.",
+      "love": "과장된 말보다 변함없는 태도가 깊은 신뢰를 쌓아줘요.",
+      "work": "핵심 조건을 먼저 정리해 두면 어떤 변수에도 침착하게 대응할 수 있어요.",
+      "money": "단단한 저축 습관이나 고정 지출 점검이 든든한 여유로 돌아와요.",
+      "advice": "오늘 꼭 지키고 싶은 나만의 작은 원칙 하나를 적어보세요."
+    },
+    "en": {
+      "name": "Gholdengo",
+      "energy": "The energy of quiet resilience",
+      "title": "One steady principle can anchor your whole day.",
+      "message": "When everything around you feels rushed, lean on your own clear standard. A calm, steady pace still reaches every goal that matters.",
+      "love": "Consistent care builds deeper trust than grand gestures.",
+      "work": "Clarifying the essentials first helps you handle any surprise smoothly.",
+      "money": "Checking recurring costs or setting aside a small amount brings peace of mind.",
+      "advice": "Write down one small standard you want to keep today."
+    }
+  },
+  {
+    "id": "30th-143",
+    "ko": {
+      "name": "짜랑고우거",
+      "energy": "장대한 도약의 에너지",
+      "title": "조금 더 넓게 바라보면 멋진 길이 열려요.",
+      "message": "오늘의 작은 변수는 더 큰 그림으로 가는 자연스러운 과정이에요. 당장의 사소한 일에 흔들리지 말고 당신이 바라는 미래의 방향을 떠올려보세요.",
+      "love": "작은 서운함보다 그동안 함께 쌓아온 좋은 기억을 먼저 떠올려봐요.",
+      "work": "눈앞의 작업이 앞으로 어떤 경험으로 이어질지 그려보면 의욕이 살아나요.",
+      "money": "단기적인 이익보다 장기적으로 나를 성장시키는 곳에 마음을 써보세요.",
+      "advice": "이번 달 안에 이루고 싶은 기분 좋은 목표 하나를 떠올려보세요."
+    },
+    "en": {
+      "name": "Kommo-o",
+      "energy": "The energy of wide horizons",
+      "title": "Lift your gaze—a bigger path is opening ahead.",
+      "message": "Today’s small detours are just stepping stones in a much larger story. Keep your eyes on where you want to grow rather than minor bumps.",
+      "love": "Focus on the warmth you’ve built together rather than a passing hiccup.",
+      "work": "Connect today’s effort to your longer-term goals to renew your drive.",
+      "money": "Invest your resources in things that grow in value over time.",
+      "advice": "Picture one joyful milestone you’d love to reach this month."
+    }
+  },
+  {
+    "id": "30th-144",
+    "ko": {
+      "name": "나옹",
+      "energy": "열린 가능성의 에너지",
+      "title": "지금의 당신에게 맞는 길을 골라도 괜찮아요.",
+      "message": "선택지가 많다고 오늘 모든 답을 정할 필요는 없어요. 나옹처럼 여러 가능성을 열어두고 지금 마음이 끌리는 한 가지를 살펴보세요. 나중에 방향을 바꿔도 괜찮아요.",
+      "love": "다른 사람의 기준보다 편안한 관계의 방식을 찾아보세요.",
+      "work": "선택지의 장단점을 적고, 작은 시험부터 해보세요.",
+      "money": "비교는 도움이 되지만 모든 조건을 완벽히 맞추려 애쓰지 마요.",
+      "advice": "두 가지 선택지의 좋은 점을 하나씩 적어보세요."
+    },
+    "en": {
+      "name": "Meowth",
+      "energy": "The energy of possibility",
+      "title": "Choose a path that fits who you are now.",
+      "message": "Having many options doesn’t mean you need every answer today. Like Meowth, stay open and explore one possibility that interests you. It’s okay to change direction later.",
+      "love": "Find a comfortable way to connect instead of following someone else’s rules.",
+      "work": "List the pros and cons, then start with a small test.",
+      "money": "Comparison helps, but you don’t need to optimize every tiny detail.",
+      "advice": "Write down one good thing about each of two options."
+    }
+  },
+  {
+    "id": "30th-145",
+    "ko": {
+      "name": "히스이 조로아",
+      "energy": "가벼운 유머의 에너지",
+      "title": "진지했던 하루에 웃음을 조금 더해보세요.",
+      "message": "오늘은 작은 실수를 오래 붙잡지 않아도 괜찮아요. 재미있는 시선으로 상황을 다시 보면 긴장이 조금 풀릴 수 있어요. 다만 농담도 서로 편안한 선 안에서 즐겨요.",
+      "love": "함께 웃을 수 있는 가벼운 이야기를 나눠보세요.",
+      "work": "막힌 일이 있다면 방식이나 환경을 잠깐 바꿔보세요.",
+      "money": "재미를 위한 소비에는 먼저 작은 한도를 정해요.",
+      "advice": "좋아하는 짧은 영상이나 재미있는 이야기를 즐겨보세요."
+    },
+    "en": {
+      "name": "Hisuian Zorua",
+      "energy": "The energy of playfulness",
+      "title": "Add a little laughter to a serious day.",
+      "message": "You don’t have to hold on to a small mistake all day. A playful perspective might ease the tension. Keep the jokes kind and comfortable for everyone.",
+      "love": "Share something light that you can both smile about.",
+      "work": "If you feel stuck, briefly change your method or surroundings.",
+      "money": "Set a small limit for spending purely for fun.",
+      "advice": "Enjoy a favorite short video or a funny story."
+    }
+  },
+  {
+    "id": "30th-146",
+    "ko": {
+      "name": "파밀리쥐",
+      "energy": "자유로운 조화의 에너지",
+      "title": "어디에나 자연스럽게 스며드는 기분 좋은 날이에요.",
+      "message": "특별히 애쓰지 않아도 주변과 편안하게 어우러지는 흐름이 찾아와요. 마음을 가볍게 열어두면 예상치 못한 즐거운 우연이 다가올 수 있어요.",
+      "love": "격식 없는 가벼운 만남이나 대화가 의외로 깊은 웃음을 선사해요.",
+      "work": "여러 사람의 의견을 부드럽게 이어주는 역할이 돋보이는 하루예요.",
+      "money": "실용적이면서도 오래 만족할 수 있는 선택과 인연이 닿아 있어요.",
+      "advice": "평소와 조금 다른 길로 걷거나 새로운 메뉴를 가볍게 골라보세요."
+    },
+    "en": {
+      "name": "Maushold",
+      "energy": "The energy of easy harmony",
+      "title": "A light, welcoming rhythm follows you everywhere today.",
+      "message": "Without forcing anything, you naturally blend into good moments today. Keeping an open, unhurried mind invites pleasant surprises.",
+      "love": "Casual, unscripted time together brings the warmest laughs.",
+      "work": "Your calm way of bridging different viewpoints shines today.",
+      "money": "Practical, everyday choices bring the most lasting satisfaction.",
+      "advice": "Take a slightly different route or try a new small treat today."
+    }
+  },
+  {
+    "id": "30th-147",
+    "ko": {
+      "name": "뜨아거 ex",
+      "energy": "축제의 불꽃 에너지",
+      "title": "설레는 마음을 숨기지 않아도 괜찮아요.",
+      "message": "오늘의 작은 호기심과 열정은 생각보다 멀리까지 빛을 전해요. 망설이던 일에 가볍게 불씨를 붙여보면 기분 좋은 흐름이 열릴 거예요.",
+      "love": "반가운 마음은 아끼지 말고 따뜻하게 표현해보세요.",
+      "work": "가장 기대되는 일부터 시작하면 나머지 일에도 자연스레 속도가 붙어요.",
+      "money": "기분 좋은 소비라도 예산을 먼저 정해두면 끝까지 개운해요.",
+      "advice": "오늘 가장 하고 싶었던 일 한 가지를 첫 순서로 올려보세요."
+    },
+    "en": {
+      "name": "Fuecoco ex",
+      "energy": "The energy of celebratory spark",
+      "title": "You don’t need to hide your excitement today.",
+      "message": "A small spark of enthusiasm travels farther than you expect. Lightly stepping toward what excites you can open a bright new rhythm.",
+      "love": "Share your warmth openly instead of holding it back.",
+      "work": "Start with the task that genuinely sparks your interest to build momentum.",
+      "money": "Even a joyful treat feels better when you set a comfortable limit first.",
+      "advice": "Put one thing you truly look forward to at the top of your day."
+    }
+  },
+  {
+    "id": "30th-148",
+    "ko": {
+      "name": "개굴닌자 ex",
+      "energy": "맑은 파도의 에너지",
+      "title": "부드러운 흐름이 생각보다 멀리 데려다줘요.",
+      "message": "억지로 밀어붙이지 않아도 괜찮아요. 물결이 길을 찾듯 지금 상황에 맞춰 한 템포 유연하게 움직이면 의외의 편안한 답을 만나게 돼요.",
+      "love": "조언보다 공감 한마디가 관계를 훨씬 부드럽게 풀어줘요.",
+      "work": "막힌 구간에서는 잠깐 물러나 다른 각도에서 바라보면 해법이 보여요.",
+      "money": "급하게 결정하지 않고 하루만 여유를 두면 더 현명한 선택이 가능해요.",
+      "advice": "따뜻하거나 시원한 물 한 잔을 천천히 마시며 숨을 고르세요."
+    },
+    "en": {
+      "name": "Greninja ex",
+      "energy": "The energy of clear tides",
+      "title": "A gentle current can carry you farther than force.",
+      "message": "You don’t have to push against every obstacle. Like water finding its path, staying flexible invites a calmer, smarter answer.",
+      "love": "A little empathy eases tension faster than quick advice.",
+      "work": "Step back from a stuck point and look at it from a fresh angle.",
+      "money": "Giving a purchase one extra day to settle leads to wiser choices.",
+      "advice": "Pause with a glass of water and take three unhurried breaths."
+    }
+  },
+  {
+    "id": "30th-149",
+    "ko": {
+      "name": "피카츄 ex",
+      "energy": "밝은 연결의 에너지",
+      "title": "반가운 인사 하나가 행운을 깨워요.",
+      "message": "오늘은 혼자 잘하려 애쓰기보다 누군가와 마음을 나눠보세요. 짧은 안부나 작은 제안이 평범한 하루에 기분 좋은 전기를 더해줄 수 있어요.",
+      "love": "먼저 가볍게 안부를 건네세요. 부담 없는 대화가 거리를 좁혀줘요.",
+      "work": "아이디어를 혼자 품지 말고 나눠보세요. 함께할 때 더 좋은 답이 보여요.",
+      "money": "작은 지출이 모이지 않도록, 결제 전에 한 번만 더 살펴보세요.",
+      "advice": "고마웠던 사람에게 짧은 메시지를 보내보세요."
+    },
+    "en": {
+      "name": "Pikachu ex",
+      "energy": "The energy of connection",
+      "title": "A little hello can spark something good.",
+      "message": "You don’t have to do everything alone today. A warm check-in or a small invitation could add a welcome spark to an ordinary day.",
+      "love": "Make the first move with a friendly hello. Keep the conversation light.",
+      "work": "Share the idea you’ve been keeping to yourself. A fresh perspective may help.",
+      "money": "Small purchases add up. Take one extra look before you pay.",
+      "advice": "Send a short thank-you message to someone you appreciate."
+    }
+  },
+  {
+    "id": "30th-150",
+    "ko": {
+      "name": "피카츄 ex",
+      "energy": "밝은 연결의 에너지",
+      "title": "반가운 인사 하나가 행운을 깨워요.",
+      "message": "오늘은 혼자 잘하려 애쓰기보다 누군가와 마음을 나눠보세요. 짧은 안부나 작은 제안이 평범한 하루에 기분 좋은 전기를 더해줄 수 있어요.",
+      "love": "먼저 가볍게 안부를 건네세요. 부담 없는 대화가 거리를 좁혀줘요.",
+      "work": "아이디어를 혼자 품지 말고 나눠보세요. 함께할 때 더 좋은 답이 보여요.",
+      "money": "작은 지출이 모이지 않도록, 결제 전에 한 번만 더 살펴보세요.",
+      "advice": "고마웠던 사람에게 짧은 메시지를 보내보세요."
+    },
+    "en": {
+      "name": "Pikachu ex",
+      "energy": "The energy of connection",
+      "title": "A little hello can spark something good.",
+      "message": "You don’t have to do everything alone today. A warm check-in or a small invitation could add a welcome spark to an ordinary day.",
+      "love": "Make the first move with a friendly hello. Keep the conversation light.",
+      "work": "Share the idea you’ve been keeping to yourself. A fresh perspective may help.",
+      "money": "Small purchases add up. Take one extra look before you pay.",
+      "advice": "Send a short thank-you message to someone you appreciate."
+    }
+  },
+  {
+    "id": "30th-151",
+    "ko": {
+      "name": "뮤츠 ex",
+      "energy": "깊은 집중의 에너지",
+      "title": "당신의 생각을 믿되, 새로운 시선도 남겨둬요.",
+      "message": "오늘은 한 가지에 깊이 집중하기 좋은 분위기를 만들어보세요. 자신만의 생각을 정리한 뒤 다른 관점도 들어보면 더 균형 있는 답을 찾을 수 있어요. 강함은 유연함과도 함께해요.",
+      "love": "마음을 단정 짓기 전에 상대의 이야기를 끝까지 들어봐요.",
+      "work": "방해 요소를 하나 줄이고 중요한 문제에 차분히 집중해요.",
+      "money": "느낌만으로 결정하지 말고 필요한 정보를 확인해보세요.",
+      "advice": "20분 동안 한 가지 일만 하는 시간을 만들어보세요."
+    },
+    "en": {
+      "name": "Mewtwo ex",
+      "energy": "The energy of focus",
+      "title": "Trust your thinking, and leave room for another view.",
+      "message": "Create a little space to focus deeply on one thing today. Sort out your own thoughts, then listen to another perspective for a more balanced answer. Strength can be flexible too.",
+      "love": "Hear the whole story before deciding what someone means.",
+      "work": "Remove one distraction and give an important problem calm attention.",
+      "money": "Check the information you need instead of deciding on a feeling alone.",
+      "advice": "Make twenty minutes for doing just one thing."
+    }
+  },
+  {
+    "id": "30th-152",
+    "ko": {
+      "name": "뮤 ex",
+      "energy": "가벼운 호기심의 에너지",
+      "title": "작은 궁금증이 새로운 즐거움의 시작이에요.",
+      "message": "익숙한 방식만 고집하지 않아도 괜찮아요. 오늘은 부담 없이 다른 길, 다른 음악, 다른 아이디어를 만나보세요. 정답을 찾기보다 즐겁게 알아가는 마음이 잘 어울려요.",
+      "love": "함께 새로운 이야깃거리나 취미를 발견해보세요.",
+      "work": "한 가지 다른 방법을 시험해보고 결과를 비교해보세요.",
+      "money": "새로운 취미는 큰 장비보다 작은 체험으로 시작해요.",
+      "advice": "평소와 다른 노래 한 곡을 들어보세요."
+    },
+    "en": {
+      "name": "Mew ex",
+      "energy": "The energy of curiosity",
+      "title": "A little curiosity can lead to a new delight.",
+      "message": "You don’t have to stick to the familiar today. Try another route, another song, or another idea without pressure. Enjoy exploring instead of chasing the perfect answer.",
+      "love": "Discover a new conversation topic or a hobby together.",
+      "work": "Test one different approach and compare what you learn.",
+      "money": "Start a new hobby with a small experience, not expensive equipment.",
+      "advice": "Listen to one song outside your usual rotation."
+    }
+  },
+  {
+    "id": "30th-153",
+    "ko": {
+      "name": "님피아 ex",
+      "energy": "깊은 집중의 에너지",
+      "title": "당신의 생각을 믿되, 새로운 시선도 남겨둬요.",
+      "message": "오늘은 한 가지에 깊이 집중하기 좋은 분위기를 만들어보세요. 자신만의 생각을 정리한 뒤 다른 관점도 들어보면 더 균형 있는 답을 찾을 수 있어요. 강함은 유연함과도 함께해요.",
+      "love": "마음을 단정 짓기 전에 상대의 이야기를 끝까지 들어봐요.",
+      "work": "방해 요소를 하나 줄이고 중요한 문제에 차분히 집중해요.",
+      "money": "느낌만으로 결정하지 말고 필요한 정보를 확인해보세요.",
+      "advice": "20분 동안 한 가지 일만 하는 시간을 만들어보세요."
+    },
+    "en": {
+      "name": "Sylveon ex",
+      "energy": "The energy of focus",
+      "title": "Trust your thinking, and leave room for another view.",
+      "message": "Create a little space to focus deeply on one thing today. Sort out your own thoughts, then listen to another perspective for a more balanced answer. Strength can be flexible too.",
+      "love": "Hear the whole story before deciding what someone means.",
+      "work": "Remove one distraction and give an important problem calm attention.",
+      "money": "Check the information you need instead of deciding on a feeling alone.",
+      "advice": "Make twenty minutes for doing just one thing."
+    }
+  },
+  {
+    "id": "30th-154",
+    "ko": {
+      "name": "팬텀 ex",
+      "energy": "가벼운 유머의 에너지",
+      "title": "진지했던 하루에 웃음을 조금 더해보세요.",
+      "message": "오늘은 작은 실수를 오래 붙잡지 않아도 괜찮아요. 재미있는 시선으로 상황을 다시 보면 긴장이 조금 풀릴 수 있어요. 다만 농담도 서로 편안한 선 안에서 즐겨요.",
+      "love": "함께 웃을 수 있는 가벼운 이야기를 나눠보세요.",
+      "work": "막힌 일이 있다면 방식이나 환경을 잠깐 바꿔보세요.",
+      "money": "재미를 위한 소비에는 먼저 작은 한도를 정해요.",
+      "advice": "좋아하는 짧은 영상이나 재미있는 이야기를 즐겨보세요."
+    },
+    "en": {
+      "name": "Gengar ex",
+      "energy": "The energy of playfulness",
+      "title": "Add a little laughter to a serious day.",
+      "message": "You don’t have to hold on to a small mistake all day. A playful perspective might ease the tension. Keep the jokes kind and comfortable for everyone.",
+      "love": "Share something light that you can both smile about.",
+      "work": "If you feel stuck, briefly change your method or surroundings.",
+      "money": "Set a small limit for spending purely for fun.",
+      "advice": "Enjoy a favorite short video or a funny story."
+    }
+  },
+  {
+    "id": "30th-155",
+    "ko": {
+      "name": "지라치 ex",
+      "energy": "단단한 중심의 에너지",
+      "title": "흔들리지 않는 기준 하나가 하루를 지켜줘요.",
+      "message": "주변이 분주할수록 나만의 원칙을 차분히 세워보세요. 단단한 마음은 서두르지 않아도 결국 원하는 곳에 닿게 해줘요.",
+      "love": "과장된 말보다 변함없는 태도가 깊은 신뢰를 쌓아줘요.",
+      "work": "핵심 조건을 먼저 정리해 두면 어떤 변수에도 침착하게 대응할 수 있어요.",
+      "money": "단단한 저축 습관이나 고정 지출 점검이 든든한 여유로 돌아와요.",
+      "advice": "오늘 꼭 지키고 싶은 나만의 작은 원칙 하나를 적어보세요."
+    },
+    "en": {
+      "name": "Jirachi ex",
+      "energy": "The energy of quiet resilience",
+      "title": "One steady principle can anchor your whole day.",
+      "message": "When everything around you feels rushed, lean on your own clear standard. A calm, steady pace still reaches every goal that matters.",
+      "love": "Consistent care builds deeper trust than grand gestures.",
+      "work": "Clarifying the essentials first helps you handle any surprise smoothly.",
+      "money": "Checking recurring costs or setting aside a small amount brings peace of mind.",
+      "advice": "Write down one small standard you want to keep today."
+    }
+  },
+  {
+    "id": "30th-156",
+    "ko": {
+      "name": "보만다 ex",
+      "energy": "넓은 시야의 에너지",
+      "title": "한 걸음 물러서면 새로운 길이 보여요.",
+      "message": "눈앞의 작은 문제에 하루를 모두 내주지 마세요. 조금 더 넓게 바라보면 꼭 붙잡지 않아도 되는 일이 보일 수 있어요. 큰 방향을 다시 잡아보는 날이에요.",
+      "love": "사소한 말 한마디보다 관계 전체의 따뜻함을 떠올려보세요.",
+      "work": "오늘의 일이 장기 목표와 어떻게 이어지는지 확인해요.",
+      "money": "당장의 할인보다 오래 쓸 수 있는 가치를 생각해보세요.",
+      "advice": "밖에 나가 하늘을 보며 잠깐 숨을 돌려보세요."
+    },
+    "en": {
+      "name": "Salamence ex",
+      "energy": "The energy of perspective",
+      "title": "Step back, and another path may appear.",
+      "message": "Don’t give your entire day to one small problem. A wider view may reveal what you can let go of. Today is a good time to reconnect with your bigger direction.",
+      "love": "Think about the warmth of the whole relationship, not one passing comment.",
+      "work": "Check how today’s tasks connect with your longer-term goals.",
+      "money": "Consider lasting usefulness rather than just a tempting discount.",
+      "advice": "Step outside, look at the sky, and take a quiet breath."
+    }
+  },
+  {
+    "id": "30th-157",
+    "ko": {
+      "name": "뮤츠 ex",
+      "energy": "미래를 비추는 오라클",
+      "title": "아직 오지 않은 멋진 내일이 먼저 인사해요.",
+      "message": "특별한 미래의 빛을 담은 카드가 찾아왔어요. 지금까지의 틀을 조금 넓혀 상상해 보세요. 오늘 품은 작은 꿈이 예상보다 선명한 현실로 다가올 거예요.",
+      "love": "앞으로 함께 해보고 싶은 즐거운 계획을 이야기해보기 좋은 날이에요.",
+      "work": "익숙한 방식 너머의 새로운 도구나 시도가 큰 영감을 줄 수 있어요.",
+      "money": "미래의 나를 위한 배움이나 경험에 마음을 열기 좋은 흐름이에요.",
+      "advice": "앞으로 꼭 해보고 싶은 설레는 일 한 가지를 적어보세요."
+    },
+    "en": {
+      "name": "Mewtwo ex",
+      "energy": "A glimpse of bright tomorrows",
+      "title": "A shining future sends you a quiet hello today.",
+      "message": "A rare futuristic card has arrived for you. Let your imagination stretch past old limits—a small dream you hold today can grow clearer than you expect.",
+      "love": "It’s a wonderful day to talk about fun plans you want to share ahead.",
+      "work": "Exploring a fresh tool or unfamiliar approach sparks real inspiration.",
+      "money": "Favor choices that support your future curiosity and growth.",
+      "advice": "Write down one exciting thing you’d love to try in the months ahead."
+    }
+  },
+  {
+    "id": "30th-158",
+    "ko": {
+      "name": "뮤 ex",
+      "energy": "미래를 비추는 오라클",
+      "title": "아직 오지 않은 멋진 내일이 먼저 인사해요.",
+      "message": "특별한 미래의 빛을 담은 카드가 찾아왔어요. 지금까지의 틀을 조금 넓혀 상상해 보세요. 오늘 품은 작은 꿈이 예상보다 선명한 현실로 다가올 거예요.",
+      "love": "앞으로 함께 해보고 싶은 즐거운 계획을 이야기해보기 좋은 날이에요.",
+      "work": "익숙한 방식 너머의 새로운 도구나 시도가 큰 영감을 줄 수 있어요.",
+      "money": "미래의 나를 위한 배움이나 경험에 마음을 열기 좋은 흐름이에요.",
+      "advice": "앞으로 꼭 해보고 싶은 설레는 일 한 가지를 적어보세요."
+    },
+    "en": {
+      "name": "Mew ex",
+      "energy": "A glimpse of bright tomorrows",
+      "title": "A shining future sends you a quiet hello today.",
+      "message": "A rare futuristic card has arrived for you. Let your imagination stretch past old limits—a small dream you hold today can grow clearer than you expect.",
+      "love": "It’s a wonderful day to talk about fun plans you want to share ahead.",
+      "work": "Exploring a fresh tool or unfamiliar approach sparks real inspiration.",
+      "money": "Favor choices that support your future curiosity and growth.",
+      "advice": "Write down one exciting thing you’d love to try in the months ahead."
+    }
   }
 ]

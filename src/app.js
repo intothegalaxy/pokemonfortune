@@ -20,15 +20,17 @@ const readingsById = new Map();
 const DRAW_DURATION_MS = 2800;
 const PREF_KEY = 'pokeoracle.preferences.v1';
 
-const RARE_KO = new Set(['AR', 'SAR', 'SR', 'UR', 'RR']);
-const RARE_EN = new Set([
+const RARE_SET = new Set([
   'Illustration Rare',
   'Special Illustration Rare',
   'Ultra Rare',
   'Hyper Rare',
   'Double Rare',
   'Rare Holo',
-  'Holo Rare V'
+  'Holo Rare V',
+  'Pikachu Rare',
+  'Futuristic Rare',
+  'RGB Rare'
 ]);
 
 const TYPE_META = {
@@ -87,6 +89,14 @@ const TYPE_META = {
     glow: 'rgba(214, 145, 104, 0.24)',
     tipKo: '몸을 조금 움직이거나 작은 목표 하나를 끝내면 기운이 확 살아나요.',
     tipEn: 'Finishing one concrete task or moving your body lifts your energy right away.'
+  },
+  Metal: {
+    ko: '강철 타입',
+    en: 'Metal',
+    color: '#a8b7c9',
+    glow: 'rgba(168, 183, 201, 0.24)',
+    tipKo: '흔들리지 않는 차분한 기준이 오늘의 가장 든든한 방패가 돼요.',
+    tipEn: 'A calm, steady standard acts as your strongest anchor today.'
   },
   Dragon: {
     ko: '드래곤 타입',
@@ -166,12 +176,12 @@ const TEXT = {
     dailyNote: '오늘의 카드는 같은 날 그대로 유지돼요.<br>Reset을 누르면 다른 카드를 뽑고 오늘의 카드로 저장해요.',
     storageWarning: '브라우저 저장이 제한되어 새로고침하면 카드와 도감이 유지되지 않을 수 있어요.',
     featureDaily: '하루 한 장',
-    featureDeck: '360장의 포켓몬 카드',
+    featureDeck: CARDS.length + '장의 포켓몬 카드',
     featureDex: '나만의 카드 도감',
     featurePrivate: '회원가입 없이',
     cardOfDay: '오늘의 카드',
     cardFromDex: '저장된 카드',
-    imageLanguage: '한국어 카드',
+    imageLanguage: 'Pokémon TCG',
     cardHint: '카드를 기울여 보거나 누르면 크게 볼 수 있어요.',
     messageLabel: '오늘 당신에게 보내는 메시지',
     loveLabel: '연애·관계',
@@ -193,7 +203,7 @@ const TEXT = {
     disclaimer: '재미로 보는 운세입니다. 중요한 결정은 자신의 판단을 따르세요.',
     legal: '독립적인 팬 프로젝트로, The Pokémon Company와 관련이 없습니다. Pokémon 관련 이미지와 상표는 각 권리자에게 귀속됩니다.',
     aboutButton: '이용 안내 · 개인정보',
-    sourceLink: '한국어 카드: 포켓몬코리아 ↗',
+    sourceLink: '카드 데이터: TCGdex ↗',
     close: '닫기',
     zoom: '카드 이미지 크게 보기',
     landing: '오늘의 카드 뽑기',
@@ -213,7 +223,7 @@ const TEXT = {
     tabCollection: '카드 도감',
     tabHistory: '운세 기록',
     scopeCollected: '수집함',
-    scopeAll: '전체 360',
+    scopeAll: '전체 ' + CARDS.length,
     allTypes: '전체 타입',
     dexEmptyCollected: '아직 모은 카드가 없어요. 오늘의 카드를 뽑아 첫 도감을 채워보세요!',
     dexEmptyFilter: '선택한 타입의 수집 카드가 아직 없어요.',
@@ -225,7 +235,7 @@ const TEXT = {
     aboutPrivacyTitle: '내 기기 안에서만',
     aboutPrivacy: '언어 설정, 일일 선택용 무작위 값, 오늘의 카드 결과, 카드 도감 및 운세 기록만 이 브라우저의 로컬 저장소에 저장해요. 이름, 생년월일, 로그인 정보는 수집하지 않으며 서버로 전송하는 데이터나 추적 스크립트가 없습니다.',
     aboutCardsTitle: '카드와 언어 안내',
-    aboutCards: '360장 각각의 실제 한국어판·영어판 카드 이미지를 포함해 인터넷 없이도 사용할 수 있어요. 언어를 바꾸면 같은 일러스트의 한국어판·영어판 카드와 해당 판본의 세트명·번호·레어도가 함께 바뀝니다. 영어 이미지는 TCGdex, 한국어 이미지는 포켓몬코리아 원본에서 가져왔으며 Pokémon 관련 권리는 각 권리자에게 있습니다.'
+    aboutCards: '151, Evolving Skies, Obsidian Flames, 30th Celebration 세트의 워터마크 없는 공식 영문 카드 ' + CARDS.length + '장을 모두 포함해 인터넷 없이도 사용할 수 있어요. 언어를 바꾸면 포켓몬 이름, 세트명, 운세와 화면이 한국어·영어로 전환되며 선택된 카드와 운세 결과는 유지돼요. 카드 이미지는 TCGdex 원본을 사용하며 Pokémon 관련 권리는 각 권리자에게 있습니다.'
   },
   en: {
     title: 'Poké Oracle · Your daily Pokémon fortune',
@@ -258,12 +268,12 @@ const TEXT = {
     dailyNote: 'Your card stays the same throughout the day.<br>Reset draws another card and saves it as today’s card.',
     storageWarning: 'Browser storage is restricted. Your card and collection may not persist after a refresh.',
     featureDaily: 'One card a day',
-    featureDeck: '360 Pokémon cards',
+    featureDeck: CARDS.length + ' Pokémon cards',
     featureDex: 'Personal card Dex',
     featurePrivate: 'No account needed',
     cardOfDay: 'Your card of the day',
     cardFromDex: 'Saved card',
-    imageLanguage: 'English card',
+    imageLanguage: 'Pokémon TCG',
     cardHint: 'Tilt the card or tap for a closer look.',
     messageLabel: 'A little message for you today',
     loveLabel: 'Love & ties',
@@ -305,7 +315,7 @@ const TEXT = {
     tabCollection: 'Card Dex',
     tabHistory: 'History',
     scopeCollected: 'Collected',
-    scopeAll: 'All 360',
+    scopeAll: 'All ' + CARDS.length,
     allTypes: 'All types',
     dexEmptyCollected: 'No cards collected yet. Reveal today’s card to start your Dex!',
     dexEmptyFilter: 'No collected cards of this type yet.',
@@ -317,7 +327,7 @@ const TEXT = {
     aboutPrivacyTitle: 'Just on your device',
     aboutPrivacy: 'Your language preference, daily selection seed, today’s card, collection Dex, and history are stored only in this browser. We collect no personal details, and there are no server uploads or tracking scripts.',
     aboutCardsTitle: 'Artwork and languages',
-    aboutCards: 'All 360 cards include real Korean and English scans for offline use. Switching languages changes the scan, set name, collector number, and rarity label to the corresponding edition while keeping your card and fortune unchanged. English scans are from TCGdex and Korean scans are official Pokémon Korea originals.'
+    aboutCards: 'Includes ' + CARDS.length + ' clean, watermark-free official English Pokémon TCG scans across 151, Evolving Skies, Obsidian Flames, and 30th Celebration for offline use. Switching languages updates the interface, Pokémon name, set title, and fortune between Korean and English while keeping your selected card intact. Card artwork is sourced from TCGdex.'
   }
 };
 
@@ -410,25 +420,17 @@ function randomIndex(max) {
 }
 
 function isRareCard(card) {
-  return RARE_KO.has(card.rarityKo) || RARE_EN.has(card.rarityEn);
+  return RARE_SET.has(card.rarity);
 }
 
 function cardEdition(card, targetLang = lang) {
-  return targetLang === 'ko'
-    ? {
-        image: card.imageKo,
-        set: card.setKo,
-        number: card.numberKo,
-        total: card.totalKo,
-        rarity: card.rarityKo
-      }
-    : {
-        image: card.image,
-        set: card.set,
-        number: card.number,
-        total: card.total,
-        rarity: card.rarityEn
-      };
+  return {
+    image: card.image,
+    set: targetLang === 'ko' ? card.setKo : card.set,
+    number: card.number,
+    total: card.total,
+    rarity: card.rarity
+  };
 }
 
 function preloadImage(src) {
@@ -749,9 +751,6 @@ function renderResult() {
   }
   $('zoomImage').alt = altText;
   $('zoomCaption').textContent = `${r.name} · ${edition.set} · ${edition.number} / ${edition.total}${edition.rarity ? ' · ' + edition.rarity : ''}`;
-
-  // Preload alternate language scan silently for instant switching
-  preloadImage(cardEdition(card, lang === 'ko' ? 'en' : 'ko').image);
 }
 
 function renderStatic() {
@@ -821,7 +820,7 @@ function renderStatic() {
     else el.textContent = value;
   }
 
-  $('sourceLink').href = lang === 'ko' ? 'https://pokemoncard.co.kr/cards' : 'https://tcgdex.dev/';
+  $('sourceLink').href = 'https://tcgdex.dev/';
   $('homeBrand').setAttribute('aria-label', t.home);
   $('dexButton').setAttribute('aria-label', t.dexAria);
   document.querySelector('.languages').setAttribute('aria-label', t.language);

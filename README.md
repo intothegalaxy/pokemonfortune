@@ -2,18 +2,18 @@
 
 포켓몬 카드 한 장으로 오늘의 작은 힌트를 만나는 한국어·영어 운세 사이트입니다.
 
-**확인하기 → 카드 섞기 & 3D 뒤집기 → 실제 포켓몬 카드 한 장 + 오늘의 운세 + 나만의 카드 도감**
+**확인하기 → 카드 섞기 & 3D 뒤집기 → 워터마크 없는 공식 포켓몬 카드 한 장 + 오늘의 운세 + 나만의 카드 도감**
 
 ## 주요 기능
 
-- **실제 한국어·영어 카드 360쌍 (이미지 720장)**  
-  151, Evolving Skies, Obsidian Flames를 기반으로 등장 포켓몬 **268종**, 실제 Pokémon TCG 카드 **360장**을 포함합니다. 언어 전환 시 같은 일러스트의 실제 한국어판·영어판 카드, 세트명, 번호, 레어도가 함께 전환됩니다.
+- **워터마크 없는 공식 포켓몬 카드 515장 (등장 포켓몬 314종)**  
+  **30th Celebration** (155장)과 **151**, **Evolving Skies**, **Obsidian Flames** (360장) 세트의 워터마크 없는 공식 영문 고화질 카드 이미지를 포함합니다. 언어 전환 시 화면, 포켓몬 이름, 세트명, 운세가 한국어·영어로 전환됩니다.
 - **3D 카드 뒤집기 & 인터랙티브 틸트·광택**  
-  카드 공개 시 3D 플립 연출과 포켓몬 타입별 은은한 오라가 적용되며, 카드를 기울이면 홀로그램·빛 반사 효과를 즐길 수 있습니다.
+  카드 공개 시 3D 플립 연출과 10개 포켓몬 타입별 은은한 오라가 적용되며, 카드를 기울이면 홀로그램·빛 반사 효과를 즐길 수 있습니다.
 - **풍성한 오늘의 운세**  
   연애·관계, 일·학업, 금전운, 오늘의 작은 실천에 더해 **오늘의 별빛 지수**, **행운의 색·숫자·시간**, **찰떡 궁합 타입**을 제공합니다.
 - **나만의 카드 도감 & 운세 기록**  
-  뽑은 카드는 브라우저 로컬 저장소에 자동 수집됩니다. 수집률(`N / 360`), 희귀 카드 수, 연속 출석일, 타입 필터, 최근 운세 기록 재열람을 지원합니다.
+  뽑은 카드는 브라우저 로컬 저장소에 자동 수집됩니다. 수집률(`N / 515`), 희귀 카드 수(`Pikachu Rare`, `Futuristic Rare`, `SAR`, `AR` 등), 연속 출석일, 타입 필터, 최근 운세 기록 재열람을 지원합니다.
 - **운세 카드 이미지 저장 & 공유**  
   서버 없이 브라우저에서 바로 `1080×1350` 세로형 운세 카드 이미지를 저장하거나 텍스트 복사 / 모바일 공유(`Web Share API`)를 할 수 있습니다.
 - **하루 한 장 유지 & Reset**  
@@ -48,13 +48,12 @@
 
 ```text
 index.html                 배포용 단일 HTML (빌드 산출물)
-assets/cards/*.webp        영어 카드 이미지 360개
-assets/cards/ko/*.webp     한국어 카드 이미지 360개
+assets/cards/*.webp        워터마크 없는 공식 카드 이미지 515개
 assets/pokemon/*.png       첫 화면 배경용 포켓몬 아트워크 6개
 assets/favicon.svg         사이트 파비콘
 assets/og-image.png        SNS/메신저 공유 미리보기 이미지 (1200×630)
-data/cards.json            카드 데이터 360건
-data/readings.json         카드별 한국어·영어 운세 360건
+data/cards.json            카드 데이터 515건
+data/readings.json         카드별 한국어·영어 운세 515건
 src/template.html          HTML 원본 템플릿
 src/styles.css             스타일시트 원본
 src/app.js                 애플리케이션 로직 원본
@@ -77,13 +76,13 @@ npm run dev
 - 운세 수정: `data/readings.json`
 - 카드 정보 수정: `data/cards.json`
 - 마크업·디자인·기능 수정: `src/template.html`, `src/styles.css`, `src/app.js`
-- 수정 후 `npm run build`를 실행하면 배포용 `index.html`이 갱신됩니다(카드 메타데이터 경량화 및 문자열 중복 제거 포함).
+- 수정 후 `npm run build`를 실행하면 배포용 `index.html`이 갱신됩니다.
 
 개인정보는 수집하지 않습니다. 언어 설정, 일일 선택용 무작위 값, 오늘의 카드 결과, 도감 및 운세 기록만 해당 브라우저의 `localStorage`에 저장됩니다.
 
 ## English
 
-A bilingual Korean/English Pokémon fortune website with **360 distinct real TCG cards (268 species)**, 3D card flip & tilt shine, daily lucky insights, a local **Card Dex & history**, and client-side **fortune card image export**.
+A bilingual Korean/English Pokémon fortune website featuring **515 watermark-free official Pokémon TCG cards (314 species)** across **30th Celebration**, **151**, **Evolving Skies**, and **Obsidian Flames**, with 3D card flip & tilt shine, daily lucky insights, a local **Card Dex & history**, and client-side **fortune card image export**.
 
 Run `npm run dev` to preview locally or `npm run build` to regenerate `index.html` after editing `src/` or `data/`. No external dependencies or API keys are required.
 

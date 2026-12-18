@@ -7,7 +7,7 @@
 <meta name="description" content="포켓몬 카드 한 장으로 만나는 오늘의 작은 힌트. 한국어와 영어로 즐기는 하루 한 장의 운세.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="포켓 오라클 · 오늘의 포켓몬 운세">
-<meta property="og:description" content="360장의 실제 한국어·영어 포켓몬 카드로 만나는 오늘의 작은 운세와 나만의 카드 도감.">
+<meta property="og:description" content="515장의 워터마크 없는 공식 포켓몬 카드로 만나는 오늘의 운세와 나만의 카드 도감.">
 <meta property="og:image" content="assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -72,7 +72,7 @@ __STYLES__
       <button id="dexButton" class="dex-pill" aria-label="내 카드 도감 열기">
         <svg aria-hidden="true"><use href="#i-dex"/></svg>
         <span id="dexButtonLabel">도감</span>
-        <span class="dex-count" id="dexCount">0/360</span>
+        <span class="dex-count" id="dexCount">0/515</span>
       </button>
       <div class="languages" role="group" aria-label="언어 선택">
         <button id="langKo" lang="ko" data-lang="ko" class="active" aria-pressed="true">한국어</button>
@@ -151,7 +151,7 @@ __STYLES__
 
       <div class="features">
         <span><svg aria-hidden="true"><use href="#i-moon"/></svg><span id="featureDaily">하루 한 장</span></span>
-        <span><svg aria-hidden="true"><use href="#i-star"/></svg><span id="featureDeck">360장의 포켓몬 카드</span></span>
+        <span><svg aria-hidden="true"><use href="#i-star"/></svg><span id="featureDeck">515장의 포켓몬 카드</span></span>
         <span><svg aria-hidden="true"><use href="#i-dex"/></svg><span id="featureDex">나만의 카드 도감</span></span>
         <span><svg aria-hidden="true"><use href="#i-lock"/></svg><span id="featurePrivate">회원가입 없이</span></span>
       </div>
@@ -169,7 +169,7 @@ __STYLES__
             <div class="card-aura" aria-hidden="true"></div>
             <div class="card-kicker">
               <span id="cardOfDay">오늘의 카드</span>
-              <span class="kicker-meta"><span id="imageLanguage">한국어 카드</span><span id="rarityTag" class="rarity-tag" hidden></span></span>
+              <span class="kicker-meta"><span id="imageLanguage">Pokémon TCG</span><span id="rarityTag" class="rarity-tag" hidden></span></span>
             </div>
 
             <div class="card-stage-3d" id="cardStage3d">
@@ -289,7 +289,7 @@ __STYLES__
     </div>
     <div class="footer-links">
       <button class="text-button" id="aboutButton">이용 안내 · 개인정보</button>
-      <a id="sourceLink" href="https://pokemoncard.co.kr/cards" target="_blank" rel="noopener noreferrer">한국어 카드: 포켓몬코리아 ↗</a>
+      <a id="sourceLink" href="https://tcgdex.dev/" target="_blank" rel="noopener noreferrer">카드 데이터: TCGdex ↗</a>
     </div>
   </footer>
 </div>
@@ -349,7 +349,7 @@ __STYLES__
       <div class="dex-filters">
         <div class="dex-mode-group">
           <button class="filter-chip active" data-scope="collected" id="scopeCollected">수집함</button>
-          <button class="filter-chip" data-scope="all" id="scopeAll">전체 360</button>
+          <button class="filter-chip" data-scope="all" id="scopeAll">전체 515</button>
         </div>
         <select id="typeFilter" class="type-select" aria-label="타입 필터"></select>
       </div>

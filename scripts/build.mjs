@@ -39,33 +39,27 @@ for (const reading of readings) {
 }
 
 for (const card of cards) {
-  if (!card.image.startsWith('assets/cards/')) throw new Error(`Invalid image path: ${card.id}`);
+  if (!card.image?.startsWith('assets/cards/')) throw new Error(`Invalid image path: ${card.id}`);
   await access(path.join(root, card.image));
-  if (!card.imageKo?.startsWith('assets/cards/ko/')) throw new Error(`Missing Korean image: ${card.id}`);
-  await access(path.join(root, card.imageKo));
-  if (!card.setKo || !card.numberKo || !card.totalKo) {
-    throw new Error(`Missing Korean edition metadata: ${card.id}`);
+  if (!card.set || !card.setKo || !card.number || !card.total) {
+    throw new Error(`Missing set metadata: ${card.id}`);
   }
 }
 
-// Slim runtime card payload (strip unused source URLs and matching provenance records)
+// Slim runtime card payload (strip unused source URLs)
 const slimCards = cards.map(c => ({
   id: c.id,
   image: c.image,
-  imageKo: c.imageKo,
   set: c.set,
-  number: c.number,
-  total: c.total,
   setKo: c.setKo,
-  numberKo: c.numberKo,
-  totalKo: c.totalKo,
+  number: String(c.number),
+  total: Number(c.total),
   dexId: c.dexId,
   type: Array.isArray(c.types) && c.types[0] ? c.types[0] : 'Colorless',
-  rarityEn: c.matching?.englishRarity ?? '',
-  rarityKo: c.matching?.koreanRarity ?? ''
+  rarity: c.rarity ?? ''
 }));
 
-// Deduplicate shared strings in readings for a dramatically smaller bundle
+// Deduplicate shared strings in readings for a smaller bundle
 const pool = [];
 const poolIndex = new Map();
 const intern = value => {
