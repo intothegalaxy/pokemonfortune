@@ -1,8 +1,8 @@
 {
   "name": "poke-oracle",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "360 real Korean/English Pokemon card pairs with daily fortunes, Reset, and Pokemon backgrounds",
+  "description": "360 real Korean/English Pokemon card pairs with daily fortunes, 3D flip/tilt, personal Dex, and image sharing",
   "type": "module",
   "engines": {
     "node": ">=18"
